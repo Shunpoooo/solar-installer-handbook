@@ -23,3 +23,13 @@ See **AUTHORING.md** for the full syntax: callouts, figures, quizzes, calculator
 Progress, checklists and scores are saved in your browser (localStorage) only.
 
 *This handbook supplements hands-on training under qualified supervision. It does not replace it. Always follow the NEC edition your AHJ has adopted and the manufacturer's instructions.*
+
+## Install it on your phone
+
+Live site: https://shunpoooo.github.io/solar-installer-handbook/
+
+- **iPhone (Safari):** open the link, tap **Share**, then **Add to Home Screen**.
+- **Android (Chrome):** open the link, tap **⋮**, then **Install app** (or **Add to Home screen**).
+
+It opens full-screen with its own icon and works offline. `node tools/build.js` also regenerates `sw.js`
+(the offline file list), so new content is cached and installed phones update on the next launch after a push.
