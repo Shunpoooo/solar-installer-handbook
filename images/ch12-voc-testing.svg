@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 470" font-family="Inter, system-ui, sans-serif">
+<title>Voc testing scenarios: comparing measured string open-circuit voltage to the temperature-corrected expected value</title>
+<rect width="720" height="470" fill="#ffffff"/>
+<rect x="14" y="12" width="692" height="44" rx="8" fill="#e6ecf5" stroke="#1d3557"/>
+<text x="360" y="31" text-anchor="middle" font-size="13" font-weight="700" fill="#1d3557">Expected at 45 °C cell: 40.2 V × [1 − 0.0027 × 20] = 38.0 V per module</text>
+<text x="360" y="48" text-anchor="middle" font-size="12" fill="#1f2328">12 modules × 38.0 V ≈ 456 V per string</text>
+<text x="20" y="96" font-size="13" font-weight="700" fill="#1f2328">String 1</text>
+<rect x="86" y="78" width="34" height="26" fill="#1d3557" stroke="#8a9099" stroke-width="1.5"/><line x1="103" y1="78" x2="103" y2="104" stroke="#47689a"/><line x1="86" y1="91" x2="120" y2="91" stroke="#47689a"/>
+<rect x="126" y="78" width="34" height="26" fill="#1d3557" stroke="#8a9099" stroke-width="1.5"/><line x1="143" y1="78" x2="143" y2="104" stroke="#47689a"/><line x1="126" y1="91" x2="160" y2="91" stroke="#47689a"/>
+<rect x="166" y="78" width="34" height="26" fill="#1d3557" stroke="#8a9099" stroke-width="1.5"/><line x1="183" y1="78" x2="183" y2="104" stroke="#47689a"/><line x1="166" y1="91" x2="200" y2="91" stroke="#47689a"/>
+<rect x="206" y="78" width="34" height="26" fill="#1d3557" stroke="#8a9099" stroke-width="1.5"/><line x1="223" y1="78" x2="223" y2="104" stroke="#47689a"/><line x1="206" y1="91" x2="240" y2="91" stroke="#47689a"/>
+<rect x="246" y="78" width="34" height="26" fill="#1d3557" stroke="#8a9099" stroke-width="1.5"/><line x1="263" y1="78" x2="263" y2="104" stroke="#47689a"/><line x1="246" y1="91" x2="280" y2="91" stroke="#47689a"/>
+<rect x="286" y="78" width="34" height="26" fill="#1d3557" stroke="#8a9099" stroke-width="1.5"/><line x1="303" y1="78" x2="303" y2="104" stroke="#47689a"/><line x1="286" y1="91" x2="320" y2="91" stroke="#47689a"/>
+<rect x="326" y="78" width="34" height="26" fill="#1d3557" stroke="#8a9099" stroke-width="1.5"/><line x1="343" y1="78" x2="343" y2="104" stroke="#47689a"/><line x1="326" y1="91" x2="360" y2="91" stroke="#47689a"/>
+<rect x="366" y="78" width="34" height="26" fill="#1d3557" stroke="#8a9099" stroke-width="1.5"/><line x1="383" y1="78" x2="383" y2="104" stroke="#47689a"/><line x1="366" y1="91" x2="400" y2="91" stroke="#47689a"/>
+<rect x="406" y="78" width="34" height="26" fill="#1d3557" stroke="#8a9099" stroke-width="1.5"/><line x1="423" y1="78" x2="423" y2="104" stroke="#47689a"/><line x1="406" y1="91" x2="440" y2="91" stroke="#47689a"/>
+<rect x="446" y="78" width="34" height="26" fill="#1d3557" stroke="#8a9099" stroke-width="1.5"/><line x1="463" y1="78" x2="463" y2="104" stroke="#47689a"/><line x1="446" y1="91" x2="480" y2="91" stroke="#47689a"/>
+<rect x="486" y="78" width="34" height="26" fill="#1d3557" stroke="#8a9099" stroke-width="1.5"/><line x1="503" y1="78" x2="503" y2="104" stroke="#47689a"/><line x1="486" y1="91" x2="520" y2="91" stroke="#47689a"/>
+<rect x="526" y="78" width="34" height="26" fill="#1d3557" stroke="#8a9099" stroke-width="1.5"/><line x1="543" y1="78" x2="543" y2="104" stroke="#47689a"/><line x1="526" y1="91" x2="560" y2="91" stroke="#47689a"/>
+<line x1="120" y1="91" x2="126" y2="91" stroke="#e09a10" stroke-width="2"/>
+<line x1="160" y1="91" x2="166" y2="91" stroke="#e09a10" stroke-width="2"/>
+<line x1="200" y1="91" x2="206" y2="91" stroke="#e09a10" stroke-width="2"/>
+<line x1="240" y1="91" x2="246" y2="91" stroke="#e09a10" stroke-width="2"/>
+<line x1="280" y1="91" x2="286" y2="91" stroke="#e09a10" stroke-width="2"/>
+<line x1="320" y1="91" x2="326" y2="91" stroke="#e09a10" stroke-width="2"/>
+<line x1="360" y1="91" x2="366" y2="91" stroke="#e09a10" stroke-width="2"/>
+<line x1="400" y1="91" x2="406" y2="91" stroke="#e09a10" stroke-width="2"/>
+<line x1="440" y1="91" x2="446" y2="91" stroke="#e09a10" stroke-width="2"/>
+<line x1="480" y1="91" x2="486" y2="91" stroke="#e09a10" stroke-width="2"/>
+<line x1="520" y1="91" x2="526" y2="91" stroke="#e09a10" stroke-width="2"/>
+<path d="M86 91 H78 V124 H586 V112 H586" fill="none" stroke="#b42318" stroke-width="2"/>
+<path d="M560 91 H576 V98 H586" fill="none" stroke="#1f2328" stroke-width="2"/>
+<rect x="590" y="72" width="92" height="56" rx="8" fill="#f3eee2" stroke="#5b616b" stroke-width="1.5"/><rect x="598" y="80" width="76" height="26" rx="3" fill="#ffffff" stroke="#5b616b"/><text x="636" y="99" text-anchor="middle" font-size="15" font-weight="700" fill="#1f7a4d">455 V</text><text x="636" y="120" text-anchor="middle" font-size="10" fill="#5b616b">V DC</text>
+<text x="86" y="146" font-size="12" font-weight="700" fill="#1f7a4d">✔ matches expected (healthy)</text>
+<text x="20" y="196" font-size="13" font-weight="700" fill="#1f2328">String 2</text>
+<rect x="86" y="178" width="34" height="26" fill="#1d3557" stroke="#8a9099" stroke-width="1.5"/><line x1="103" y1="178" x2="103" y2="204" stroke="#47689a"/><line x1="86" y1="191" x2="120" y2="191" stroke="#47689a"/>
+<rect x="126" y="178" width="34" height="26" fill="#1d3557" stroke="#8a9099" stroke-width="1.5"/><line x1="143" y1="178" x2="143" y2="204" stroke="#47689a"/><line x1="126" y1="191" x2="160" y2="191" stroke="#47689a"/>
+<rect x="166" y="178" width="34" height="26" fill="#1d3557" stroke="#8a9099" stroke-width="1.5"/><line x1="183" y1="178" x2="183" y2="204" stroke="#47689a"/><line x1="166" y1="191" x2="200" y2="191" stroke="#47689a"/>
+<rect x="206" y="178" width="34" height="26" fill="#1d3557" stroke="#8a9099" stroke-width="1.5"/><line x1="223" y1="178" x2="223" y2="204" stroke="#47689a"/><line x1="206" y1="191" x2="240" y2="191" stroke="#47689a"/>
+<rect x="246" y="178" width="34" height="26" fill="#1d3557" stroke="#8a9099" stroke-width="1.5"/><line x1="263" y1="178" x2="263" y2="204" stroke="#47689a"/><line x1="246" y1="191" x2="280" y2="191" stroke="#47689a"/>
+<rect x="286" y="178" width="34" height="26" fill="#1d3557" stroke="#8a9099" stroke-width="1.5"/><line x1="303" y1="178" x2="303" y2="204" stroke="#47689a"/><line x1="286" y1="191" x2="320" y2="191" stroke="#47689a"/>
+<rect x="326" y="178" width="34" height="26" fill="#1d3557" stroke="#8a9099" stroke-width="1.5"/><line x1="343" y1="178" x2="343" y2="204" stroke="#47689a"/><line x1="326" y1="191" x2="360" y2="191" stroke="#47689a"/><path d="M323 175 L363 207 M363 175 L323 207" stroke="#b42318" stroke-width="3"/>
+<rect x="366" y="178" width="34" height="26" fill="#1d3557" stroke="#8a9099" stroke-width="1.5"/><line x1="383" y1="178" x2="383" y2="204" stroke="#47689a"/><line x1="366" y1="191" x2="400" y2="191" stroke="#47689a"/>
+<rect x="406" y="178" width="34" height="26" fill="#1d3557" stroke="#8a9099" stroke-width="1.5"/><line x1="423" y1="178" x2="423" y2="204" stroke="#47689a"/><line x1="406" y1="191" x2="440" y2="191" stroke="#47689a"/>
+<rect x="446" y="178" width="34" height="26" fill="#1d3557" stroke="#8a9099" stroke-width="1.5"/><line x1="463" y1="178" x2="463" y2="204" stroke="#47689a"/><line x1="446" y1="191" x2="480" y2="191" stroke="#47689a"/>
+<rect x="486" y="178" width="34" height="26" fill="#1d3557" stroke="#8a9099" stroke-width="1.5"/><line x1="503" y1="178" x2="503" y2="204" stroke="#47689a"/><line x1="486" y1="191" x2="520" y2="191" stroke="#47689a"/>
+<rect x="526" y="178" width="34" height="26" fill="#1d3557" stroke="#8a9099" stroke-width="1.5"/><line x1="543" y1="178" x2="543" y2="204" stroke="#47689a"/><line x1="526" y1="191" x2="560" y2="191" stroke="#47689a"/>
+<line x1="120" y1="191" x2="126" y2="191" stroke="#e09a10" stroke-width="2"/>
+<line x1="160" y1="191" x2="166" y2="191" stroke="#e09a10" stroke-width="2"/>
+<line x1="200" y1="191" x2="206" y2="191" stroke="#e09a10" stroke-width="2"/>
+<line x1="240" y1="191" x2="246" y2="191" stroke="#e09a10" stroke-width="2"/>
+<line x1="280" y1="191" x2="286" y2="191" stroke="#e09a10" stroke-width="2"/>
+<line x1="320" y1="191" x2="326" y2="191" stroke="#e09a10" stroke-width="2"/>
+<line x1="360" y1="191" x2="366" y2="191" stroke="#e09a10" stroke-width="2"/>
+<line x1="400" y1="191" x2="406" y2="191" stroke="#e09a10" stroke-width="2"/>
+<line x1="440" y1="191" x2="446" y2="191" stroke="#e09a10" stroke-width="2"/>
+<line x1="480" y1="191" x2="486" y2="191" stroke="#e09a10" stroke-width="2"/>
+<line x1="520" y1="191" x2="526" y2="191" stroke="#e09a10" stroke-width="2"/>
+<path d="M86 191 H78 V224 H586 V212 H586" fill="none" stroke="#b42318" stroke-width="2"/>
+<path d="M560 191 H576 V198 H586" fill="none" stroke="#1f2328" stroke-width="2"/>
+<rect x="590" y="172" width="92" height="56" rx="8" fill="#f3eee2" stroke="#5b616b" stroke-width="1.5"/><rect x="598" y="180" width="76" height="26" rx="3" fill="#ffffff" stroke="#5b616b"/><text x="636" y="199" text-anchor="middle" font-size="15" font-weight="700" fill="#b42318">418 V</text><text x="636" y="220" text-anchor="middle" font-size="10" fill="#5b616b">V DC</text>
+<text x="86" y="246" font-size="12" font-weight="700" fill="#b42318">456 − 418 = 38 V ≈ ONE module missing</text>
+<text x="86" y="264" font-size="11" fill="#5b616b">Possible causes: failed / shorted module, or a string that is one module short</text>
+<rect x="14" y="296" width="224" height="160" rx="10" fill="#fdf0d2" stroke="#e4dccb"/>
+<text x="26" y="318" font-size="12" font-weight="700" fill="#1f2328">One shorted bypass diode</text>
+<text x="26" y="346" font-size="20" font-weight="700" fill="#9a6400">≈ 443 V</text>
+<text x="26" y="372" font-size="11" fill="#1f2328">Drop ≈ 12.7 V = 1/3 of a module</text>
+<text x="26" y="389" font-size="11" fill="#1f2328">(3 diodes per module, each covers</text>
+<text x="26" y="406" font-size="11" fill="#1f2328">1/3 of the cells). Thermal image shows</text>
+<text x="26" y="423" font-size="11" fill="#1f2328">one hot substring.</text>
+<rect x="248" y="296" width="224" height="160" rx="10" fill="#fdf0d2" stroke="#e4dccb"/>
+<text x="260" y="318" font-size="12" font-weight="700" fill="#1f2328">About half the expected Voc</text>
+<text x="260" y="346" font-size="20" font-weight="700" fill="#9a6400">≈ 228 V</text>
+<text x="260" y="372" font-size="11" fill="#1f2328">Likely miswiring: two half-strings</text>
+<text x="260" y="389" font-size="11" fill="#1f2328">paralleled instead of in series, or</text>
+<text x="260" y="406" font-size="11" fill="#1f2328">measuring the wrong home run.</text>
+<text x="260" y="423" font-size="11" fill="#1f2328">Trace against the as-built.</text>
+<rect x="482" y="296" width="224" height="160" rx="10" fill="#fbe9e7" stroke="#b42318"/>
+<text x="494" y="318" font-size="12" font-weight="700" fill="#1f2328">Negative reading</text>
+<text x="494" y="346" font-size="20" font-weight="700" fill="#b42318">−456 V</text>
+<text x="494" y="372" font-size="11" fill="#1f2328">Reversed polarity (PV+ and PV−</text>
+<text x="494" y="389" font-size="11" fill="#1f2328">swapped). DO NOT connect: fix the</text>
+<text x="494" y="406" font-size="11" fill="#1f2328">wiring first. Check meter leads</text>
+<text x="494" y="423" font-size="11" fill="#1f2328">are on the right terminals.</text>
+</svg>

@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 420" font-family="Inter, system-ui, sans-serif">
+<title>Single-line diagram of a hybrid inverter with battery feeding a critical loads panel during a grid outage</title>
+<rect width="720" height="420" fill="#fff"/>
+<text x="20" y="26" font-size="14" font-weight="700" fill="#1d3557">Critical (backup) loads panel · shown during a grid outage</text>
+<g transform="translate(30 70)"><line x1="20" y1="0" x2="20" y2="90" stroke="#8a6a44" stroke-width="5"/><line x1="0" y1="12" x2="40" y2="12" stroke="#8a6a44" stroke-width="4"/><text x="20" y="108" text-anchor="middle" font-size="11.5" font-weight="700" fill="#1f2328">Utility</text></g>
+<path d="M70 90 H110" stroke="#1f2328" stroke-width="3"/>
+<path d="M78 76 l16 28 M94 76 l-16 28" stroke="#b42318" stroke-width="3.5" stroke-linecap="round"/><text x="86" y="70" text-anchor="middle" font-size="10.5" font-weight="700" fill="#b42318">outage</text>
+<circle cx="132" cy="90" r="22" fill="#fff" stroke="#5b616b" stroke-width="2"/><text x="132" y="94" text-anchor="middle" font-size="11" font-weight="700" fill="#1f2328">kWh</text><text x="132" y="128" text-anchor="middle" font-size="11" fill="#5b616b">Meter</text>
+<path d="M154 90 H190" stroke="#1f2328" stroke-width="3"/>
+<rect x="190" y="50" width="164" height="200" rx="6" fill="#f3eee2" stroke="#5b616b" stroke-width="2"/>
+<text x="265" y="70" text-anchor="middle" font-size="12" font-weight="700" fill="#1d3557">Main panel</text>
+<rect x="250" y="80" width="30" height="18" fill="#fff" stroke="#1f2328"/><text x="265" y="93" text-anchor="middle" font-size="9.5" font-weight="700">MAIN</text>
+<line x1="265" y1="98" x2="265" y2="238" stroke="#9a6400" stroke-width="5"/>
+<rect x="271" y="112" width="22" height="14" fill="#fff" stroke="#1f2328"/>
+<text x="299" y="123" font-size="10" fill="#5b616b" >Central A/C</text>
+<rect x="271" y="137" width="22" height="14" fill="#fff" stroke="#1f2328"/>
+<text x="299" y="148" font-size="10" fill="#5b616b" >Range</text>
+<rect x="271" y="162" width="22" height="14" fill="#fff" stroke="#1f2328"/>
+<text x="299" y="173" font-size="10" fill="#5b616b" >Dryer</text>
+<rect x="271" y="187" width="22" height="14" fill="#fff" stroke="#1f2328"/>
+<text x="299" y="198" font-size="10" fill="#5b616b" >EV charger</text>
+<rect x="271" y="212" width="22" height="14" fill="#fdf0d2" stroke="#1f2328"/>
+<text x="299" y="223" font-size="10" fill="#9a6400" font-weight="700">PV/ESS 40 A</text>
+<text x="200" y="245" font-size="10" fill="#b42318">dark during outage</text>
+<path d="M354 225 H384 V168 H410" stroke="#1f2328" stroke-width="3" fill="none"/>
+<rect x="410" y="110" width="140" height="130" rx="7" fill="#fdf0d2" stroke="#9a6400" stroke-width="2"/>
+<text x="480" y="130" text-anchor="middle" font-size="12" font-weight="700" fill="#1d3557">Hybrid inverter</text>
+<text x="480" y="144" text-anchor="middle" font-size="10" fill="#5b616b">(multimode)</text>
+<line x1="410" y1="168" x2="428" y2="168" stroke="#1f2328" stroke-width="2.5"/><circle cx="430" cy="168" r="3" fill="#1f2328"/><line x1="430" y1="168" x2="452" y2="154" stroke="#b42318" stroke-width="2.5"/><circle cx="456" cy="168" r="3" fill="#1f2328"/><line x1="456" y1="168" x2="550" y2="168" stroke="#1f2328" stroke-width="2"/>
+<text x="440" y="186" font-size="9.5" fill="#b42318">transfer relay OPEN</text>
+<text x="440" y="198" font-size="9.5" fill="#b42318">(isolated from grid)</text>
+<text x="480" y="226" text-anchor="middle" font-size="10" fill="#1f2328">DC ↔ AC conversion</text>
+<g transform="translate(430 290)"><rect x="0" y="0" width="26" height="40" fill="#1d3557" stroke="#47689a"/><rect x="28" y="0" width="26" height="40" fill="#1d3557" stroke="#47689a"/><rect x="56" y="0" width="26" height="40" fill="#1d3557" stroke="#47689a"/><text x="40" y="56" text-anchor="middle" font-size="11" font-weight="700">PV array</text></g>
+<path d="M460 290 V240" stroke="#b42318" stroke-width="3"/><path d="M470 290 V240" stroke="#1f2328" stroke-width="3"/>
+<rect x="560" y="290" width="80" height="54" rx="5" fill="#e5f4ec" stroke="#1f7a4d" stroke-width="2"/><rect x="590" y="284" width="20" height="6" fill="#1f7a4d"/><text x="600" y="315" text-anchor="middle" font-size="11.5" font-weight="700" fill="#1f7a4d">Battery</text><text x="600" y="331" text-anchor="middle" font-size="10" fill="#1f7a4d">ESS (UL 9540)</text>
+<path d="M576 290 V265 H520 V240" stroke="#b42318" stroke-width="3" fill="none"/><path d="M586 290 V258 H530 V240" stroke="#1f2328" stroke-width="3" fill="none"/>
+<path d="M550 168 H596 V96 H610" stroke="#1f2328" stroke-width="3" fill="none"/>
+<text x="554" y="184" font-size="10" fill="#5b616b">backup</text>
+<rect x="610" y="40" width="100" height="200" rx="6" fill="#e5f4ec" stroke="#1f7a4d" stroke-width="2"/>
+<text x="660" y="58" text-anchor="middle" font-size="11.5" font-weight="700" fill="#1f7a4d">Critical loads</text><text x="660" y="72" text-anchor="middle" font-size="11.5" font-weight="700" fill="#1f7a4d">panel</text>
+<rect x="618" y="84" width="18" height="13" fill="#fff" stroke="#1f2328"/><text x="641" y="94" font-size="9.5" fill="#1f2328">Refrigerator</text>
+<rect x="618" y="108" width="18" height="13" fill="#fff" stroke="#1f2328"/><text x="641" y="118" font-size="9.5" fill="#1f2328">Furnace fan</text>
+<rect x="618" y="132" width="18" height="13" fill="#fff" stroke="#1f2328"/><text x="641" y="142" font-size="9.5" fill="#1f2328">Well pump</text>
+<rect x="618" y="156" width="18" height="13" fill="#fff" stroke="#1f2328"/><text x="641" y="166" font-size="9.5" fill="#1f2328">Lights</text>
+<rect x="618" y="180" width="18" height="13" fill="#fff" stroke="#1f2328"/><text x="641" y="190" font-size="9.5" fill="#1f2328">Internet</text>
+<rect x="618" y="204" width="18" height="13" fill="#fff" stroke="#1f2328"/><text x="641" y="214" font-size="9.5" fill="#1f2328">Kitchen outlets</text>
+<text x="660" y="256" text-anchor="middle" font-size="10" font-weight="700" fill="#1f7a4d">stays ON in outage</text>
+<rect x="20" y="290" width="390" height="112" rx="8" fill="#fff" stroke="#e4dccb"/>
+<text x="32" y="310" font-size="11" fill="#1f2328"><tspan font-weight="700">Normal (grid up):</tspan> relay closed; PV and battery serve loads, charge,</text>
+<text x="32" y="326" font-size="11" fill="#1f2328"><tspan font-weight="700"></tspan> and export through the main panel.</text>
+<text x="32" y="342" font-size="11" fill="#1f2328"><tspan font-weight="700">Outage:</tspan> inverter opens its relay (anti-islanding for line</text>
+<text x="32" y="358" font-size="11" fill="#1f2328"><tspan font-weight="700"></tspan> workers), then runs ONLY the critical loads panel</text>
+<text x="32" y="374" font-size="11" fill="#1f2328"><tspan font-weight="700"></tspan> from PV + battery. Big loads stay in the main panel.</text>
+<text x="32" y="390" font-size="11" fill="#1f2328"><tspan font-weight="700">Size check:</tspan> inverter kW and surge must cover the backup panel.</text>
+</svg>

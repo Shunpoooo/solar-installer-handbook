@@ -1,0 +1,103 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 410" font-family="Inter, system-ui, sans-serif">
+<title>Module with three substrings and bypass diodes; a shaded cell causes its substring diode to conduct</title>
+<defs><marker id="ar" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#e09a10"/></marker></defs>
+<rect width="720" height="410" fill="#ffffff"/>
+<rect x="55" y="55" width="390" height="238" rx="4" fill="#e4dccb"/>
+<rect x="61" y="61" width="36" height="36" fill="#1d3557"/>
+<rect x="99" y="61" width="36" height="36" fill="#1d3557"/>
+<rect x="137" y="61" width="36" height="36" fill="#1d3557"/>
+<rect x="175" y="61" width="36" height="36" fill="#1d3557"/>
+<rect x="213" y="61" width="36" height="36" fill="#1d3557"/>
+<rect x="251" y="61" width="36" height="36" fill="#1d3557"/>
+<rect x="289" y="61" width="36" height="36" fill="#1d3557"/>
+<rect x="327" y="61" width="36" height="36" fill="#1d3557"/>
+<rect x="365" y="61" width="36" height="36" fill="#1d3557"/>
+<rect x="403" y="61" width="36" height="36" fill="#1d3557"/>
+<rect x="61" y="99" width="36" height="36" fill="#1d3557"/>
+<rect x="99" y="99" width="36" height="36" fill="#1d3557"/>
+<rect x="137" y="99" width="36" height="36" fill="#1d3557"/>
+<rect x="175" y="99" width="36" height="36" fill="#1d3557"/>
+<rect x="213" y="99" width="36" height="36" fill="#1d3557"/>
+<rect x="251" y="99" width="36" height="36" fill="#1d3557"/>
+<rect x="289" y="99" width="36" height="36" fill="#1d3557"/>
+<rect x="327" y="99" width="36" height="36" fill="#1d3557"/>
+<rect x="365" y="99" width="36" height="36" fill="#1d3557"/>
+<rect x="403" y="99" width="36" height="36" fill="#1d3557"/>
+<rect x="61" y="137" width="36" height="36" fill="#47689a"/>
+<rect x="99" y="137" width="36" height="36" fill="#47689a"/>
+<rect x="137" y="137" width="36" height="36" fill="#47689a"/>
+<rect x="175" y="137" width="36" height="36" fill="#47689a"/>
+<rect x="213" y="137" width="36" height="36" fill="#47689a"/>
+<rect x="251" y="137" width="36" height="36" fill="#47689a"/>
+<rect x="289" y="137" width="36" height="36" fill="#47689a"/>
+<rect x="327" y="137" width="36" height="36" fill="#47689a"/>
+<rect x="365" y="137" width="36" height="36" fill="#47689a"/>
+<rect x="403" y="137" width="36" height="36" fill="#47689a"/>
+<rect x="61" y="175" width="36" height="36" fill="#47689a"/>
+<rect x="99" y="175" width="36" height="36" fill="#47689a"/>
+<rect x="137" y="175" width="36" height="36" fill="#47689a"/>
+<rect x="175" y="175" width="36" height="36" fill="#47689a"/>
+<rect x="213" y="175" width="36" height="36" fill="#47689a"/>
+<rect x="251" y="175" width="36" height="36" fill="#47689a"/>
+<rect x="289" y="175" width="36" height="36" fill="#47689a"/>
+<rect x="327" y="175" width="36" height="36" fill="#47689a"/>
+<rect x="365" y="175" width="36" height="36" fill="#47689a"/>
+<rect x="403" y="175" width="36" height="36" fill="#47689a"/>
+<rect x="61" y="213" width="36" height="36" fill="#1d3557"/>
+<rect x="99" y="213" width="36" height="36" fill="#1d3557"/>
+<rect x="137" y="213" width="36" height="36" fill="#1d3557"/>
+<rect x="175" y="213" width="36" height="36" fill="#1d3557"/>
+<rect x="213" y="213" width="36" height="36" fill="#1d3557"/>
+<rect x="251" y="213" width="36" height="36" fill="#1d3557"/>
+<rect x="289" y="213" width="36" height="36" fill="#1d3557"/>
+<rect x="327" y="213" width="36" height="36" fill="#1d3557"/>
+<rect x="365" y="213" width="36" height="36" fill="#1d3557"/>
+<rect x="403" y="213" width="36" height="36" fill="#1d3557"/>
+<rect x="61" y="251" width="36" height="36" fill="#1d3557"/>
+<rect x="99" y="251" width="36" height="36" fill="#1d3557"/>
+<rect x="137" y="251" width="36" height="36" fill="#1d3557"/>
+<rect x="175" y="251" width="36" height="36" fill="#1d3557"/>
+<rect x="213" y="251" width="36" height="36" fill="#1d3557"/>
+<rect x="251" y="251" width="36" height="36" fill="#1d3557"/>
+<rect x="289" y="251" width="36" height="36" fill="#1d3557"/>
+<rect x="327" y="251" width="36" height="36" fill="#1d3557"/>
+<rect x="365" y="251" width="36" height="36" fill="#1d3557"/>
+<rect x="403" y="251" width="36" height="36" fill="#1d3557"/>
+<line x1="55" y1="136" x2="445" y2="136" stroke="#ffffff" stroke-width="3"/>
+<line x1="55" y1="212" x2="445" y2="212" stroke="#ffffff" stroke-width="3"/>
+<ellipse cx="199.0" cy="155.0" rx="34" ry="26" fill="#5b616b" fill-opacity="0.55"/>
+<text x="199.0" y="44" font-size="12" font-weight="700" fill="#1f2328" text-anchor="middle">leaf shading one cell</text>
+<line x1="199.0" y1="50" x2="199.0" y2="129.0" stroke="#1f2328" stroke-width="1.2"/>
+<rect x="480" y="50" width="120" height="248" rx="8" fill="#f3eee2" stroke="#5b616b"/>
+<text x="540" y="42" font-size="12" font-weight="700" fill="#1f2328" text-anchor="middle">Junction box</text>
+<line x1="445" y1="68" x2="540" y2="68" stroke="#1f2328" stroke-width="2"/>
+<circle cx="540" cy="68" r="3.5" fill="#1f2328"/>
+<line x1="445" y1="136" x2="540" y2="136" stroke="#1f2328" stroke-width="2"/>
+<circle cx="540" cy="136" r="3.5" fill="#1f2328"/>
+<line x1="445" y1="212" x2="540" y2="212" stroke="#1f2328" stroke-width="2"/>
+<circle cx="540" cy="212" r="3.5" fill="#1f2328"/>
+<line x1="445" y1="280" x2="540" y2="280" stroke="#1f2328" stroke-width="2"/>
+<circle cx="540" cy="280" r="3.5" fill="#1f2328"/>
+<line x1="540" y1="68" x2="540" y2="136" stroke="#1f2328" stroke-width="2"/>
+<polygon points="529,110.0 551,110.0 540,94.0" fill="#1f2328"/>
+<line x1="529" y1="93.0" x2="551" y2="93.0" stroke="#1f2328" stroke-width="3"/>
+<text x="558" y="106.0" font-size="12" font-weight="700" fill="#1f2328">D1</text>
+<line x1="540" y1="136" x2="540" y2="212" stroke="#e09a10" stroke-width="3"/>
+<polygon points="529,182.0 551,182.0 540,166.0" fill="#e09a10"/>
+<line x1="529" y1="165.0" x2="551" y2="165.0" stroke="#e09a10" stroke-width="3"/>
+<text x="558" y="178.0" font-size="12" font-weight="700" fill="#e09a10">D2 ON</text>
+<line x1="540" y1="212" x2="540" y2="280" stroke="#1f2328" stroke-width="2"/>
+<polygon points="529,254.0 551,254.0 540,238.0" fill="#1f2328"/>
+<line x1="529" y1="237.0" x2="551" y2="237.0" stroke="#1f2328" stroke-width="3"/>
+<text x="558" y="250.0" font-size="12" font-weight="700" fill="#1f2328">D3</text>
+<line x1="540" y1="68" x2="630" y2="68" stroke="#b42318" stroke-width="3"/>
+<text x="634" y="73" font-size="15" font-weight="700" fill="#b42318">+</text>
+<line x1="540" y1="280" x2="630" y2="280" stroke="#1f2328" stroke-width="3"/>
+<text x="634" y="285" font-size="17" font-weight="700" fill="#1f2328">−</text>
+<path d="M430,250 L72,250 " fill="none" stroke="#e09a10" stroke-width="2.5" stroke-dasharray="6 4" marker-end="url(#ar)"/>
+<path d="M72,98 L430,98" fill="none" stroke="#e09a10" stroke-width="2.5" stroke-dasharray="6 4" marker-end="url(#ar)"/>
+<text x="60" y="322" font-size="12" fill="#1f2328"><tspan font-weight="700" fill="#1d3557">Substrings 1 and 3</tspan> keep producing (amber path).</text>
+<text x="60" y="340" font-size="12" fill="#1f2328"><tspan font-weight="700" fill="#47689a">Substring 2</tspan> can't carry the string current, so <tspan font-weight="700" fill="#9a6400">D2 turns on</tspan> and current flows around it.</text>
+<text x="60" y="358" font-size="12" fill="#1f2328">Result: module voltage drops by about one-third (e.g. Vmp 30.8 V → ≈ 20.5 V),</text>
+<text x="60" y="376" font-size="12" fill="#1f2328">and the shaded cells are protected from hot spots.</text>
+</svg>

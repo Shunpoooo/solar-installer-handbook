@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 360" font-family="Inter, system-ui, sans-serif">
+  <title>Comparison of residential, commercial and utility-scale solar segments</title>
+  <rect width="720" height="360" fill="#ffffff"/>
+  <!-- column frames -->
+  <g>
+    <rect x="15" y="10" width="220" height="340" rx="12" fill="#fdf0d2"/>
+    <rect x="250" y="10" width="220" height="340" rx="12" fill="#e6ecf5"/>
+    <rect x="485" y="10" width="220" height="340" rx="12" fill="#e5f4ec"/>
+  </g>
+  <g font-size="15" font-weight="700" text-anchor="middle">
+    <text x="125" y="36" fill="#9a6400">Residential</text>
+    <text x="360" y="36" fill="#1d3557">Commercial &amp; industrial</text>
+    <text x="595" y="36" fill="#1f7a4d">Utility-scale</text>
+  </g>
+  <!-- house -->
+  <g>
+    <polygon points="70,120 125,72 180,120" fill="#5b616b"/>
+    <rect x="80" y="120" width="90" height="50" fill="#f3eee2" stroke="#5b616b"/>
+    <rect x="115" y="140" width="20" height="30" fill="#5b616b"/>
+    <polygon points="98,104 125,80 152,104 125,104" fill="#1d3557"/>
+    <polygon points="92,110 125,81 158,110" fill="none" stroke="#1d3557" stroke-width="0"/>
+    <g stroke="#47689a" stroke-width="1"><line x1="112" y1="92" x2="138" y2="92"/><line x1="104" y1="99" x2="146" y2="99"/></g>
+  </g>
+  <!-- warehouse -->
+  <g>
+    <rect x="285" y="105" width="150" height="65" fill="#f3eee2" stroke="#5b616b"/>
+    <rect x="280" y="98" width="160" height="8" fill="#5b616b"/>
+    <g fill="#1d3557"><rect x="292" y="84" width="30" height="12" transform="skewX(-15)" /><rect x="332" y="84" width="30" height="12" transform="skewX(-15)"/><rect x="372" y="84" width="30" height="12" transform="skewX(-15)"/><rect x="412" y="84" width="22" height="12" transform="skewX(-15)"/></g>
+    <rect x="300" y="135" width="30" height="35" fill="#5b616b"/><rect x="345" y="135" width="30" height="35" fill="#5b616b"/>
+  </g>
+  <!-- tracker field -->
+  <g>
+    <g fill="#1d3557"><rect x="510" y="85" width="170" height="11"/><rect x="510" y="115" width="170" height="11"/><rect x="510" y="145" width="170" height="11"/></g>
+    <g stroke="#5b616b" stroke-width="2"><line x1="530" y1="96" x2="530" y2="106"/><line x1="595" y1="96" x2="595" y2="106"/><line x1="660" y1="96" x2="660" y2="106"/><line x1="530" y1="126" x2="530" y2="136"/><line x1="595" y1="126" x2="595" y2="136"/><line x1="660" y1="126" x2="660" y2="136"/><line x1="530" y1="156" x2="530" y2="166"/><line x1="595" y1="156" x2="595" y2="166"/><line x1="660" y1="156" x2="660" y2="166"/></g>
+    <line x1="500" y1="170" x2="690" y2="170" stroke="#1f7a4d" stroke-width="2"/>
+  </g>
+  <!-- rows -->
+  <g font-size="12" fill="#1f2328">
+    <g font-weight="700" fill="#5b616b" font-size="10" letter-spacing="1">
+      <text x="30" y="198">TYPICAL SIZE</text><text x="265" y="198">TYPICAL SIZE</text><text x="500" y="198">TYPICAL SIZE</text>
+      <text x="30" y="243">WHERE</text><text x="265" y="243">WHERE</text><text x="500" y="243">WHERE</text>
+      <text x="30" y="288">DAILY WORK</text><text x="265" y="288">DAILY WORK</text><text x="500" y="288">DAILY WORK</text>
+    </g>
+    <text x="30" y="215">A few kW to ~20+ kW</text>
+    <text x="30" y="260">Pitched house roofs</text>
+    <text x="30" y="305">Small crew, new site every</text>
+    <text x="30" y="321">day or two, lots of roof work</text>
+    <text x="30" y="337">and customer contact</text>
+
+    <text x="265" y="215">Tens of kW to several MW</text>
+    <text x="265" y="260">Low-slope roofs, carports</text>
+    <text x="265" y="305">Three-phase inverters, more</text>
+    <text x="265" y="321">conduit, ballasted racking,</text>
+    <text x="265" y="337">GC coordination</text>
+
+    <text x="500" y="215">Several MW to hundreds of MW</text>
+    <text x="500" y="260">Ground mounts, trackers</text>
+    <text x="500" y="305">Large crews, repetitive tasks,</text>
+    <text x="500" y="321">heavy equipment, DC up to</text>
+    <text x="500" y="337">1,500 V</text>
+  </g>
+</svg>

@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 440" font-family="Inter, system-ui, sans-serif">
+<title>Where residential energy storage systems may be installed under the 2021 IRC and NFPA 855</title>
+<rect width="720" height="440" fill="#fff"/>
+<text x="20" y="26" font-size="14" font-weight="700" fill="#1d3557">Residential ESS locations (2021 IRC R328 / NFPA 855 baseline)</text>
+<rect x="0" y="300" width="720" height="140" fill="#f3eee2"/>
+<line x1="0" y1="300" x2="720" y2="300" stroke="#5b616b" stroke-width="2"/>
+<path d="M30 160 L225 70 L420 160" fill="none" stroke="#5b616b" stroke-width="4" stroke-linejoin="round"/>
+<rect x="40" y="160" width="380" height="140" fill="#fff" stroke="#5b616b" stroke-width="2"/>
+<rect x="40" y="300" width="380" height="90" fill="#fff" stroke="#5b616b" stroke-width="2"/>
+<line x1="170" y1="160" x2="170" y2="300" stroke="#5b616b" stroke-width="1.5"/>
+<line x1="215" y1="160" x2="215" y2="300" stroke="#5b616b" stroke-width="1.5"/>
+<line x1="330" y1="160" x2="330" y2="300" stroke="#5b616b" stroke-width="1.5"/>
+<rect x="40" y="160" width="175" height="140" fill="#fdecea" fill-opacity="0.6"/>
+<text x="105" y="185" text-anchor="middle" font-size="12" font-weight="700" fill="#b42318">Bedroom</text>
+<circle cx="105" cy="215" r="10" fill="#b42318"/><path d="M101 211 l8 8 M109 211 l-8 8" stroke="#fff" stroke-width="2.5" stroke-linecap="round"/>
+<text x="192" y="185" text-anchor="middle" font-size="10" font-weight="700" fill="#b42318">Closet</text><text x="192" y="198" text-anchor="middle" font-size="9.5" fill="#b42318">opens to</text><text x="192" y="210" text-anchor="middle" font-size="9.5" fill="#b42318">bedroom</text>
+<circle cx="192" cy="232" r="10" fill="#b42318"/><path d="M188 228 l8 8 M196 228 l-8 8" stroke="#fff" stroke-width="2.5" stroke-linecap="round"/>
+<text x="272" y="185" text-anchor="middle" font-size="12" font-weight="700" fill="#5b616b">Living space</text>
+<text x="272" y="200" text-anchor="middle" font-size="10" fill="#5b616b">(habitable: generally</text><text x="272" y="213" text-anchor="middle" font-size="10" fill="#5b616b">not allowed)</text>
+<text x="375" y="180" text-anchor="middle" font-size="11" font-weight="700" fill="#1f7a4d">Utility</text><text x="375" y="193" text-anchor="middle" font-size="11" font-weight="700" fill="#1f7a4d">closet</text>
+<rect x="362" y="240" width="26" height="40" rx="3" fill="#e5f4ec" stroke="#1f7a4d" stroke-width="2"/><path d="M372.0 250 l-4 10 h7 l-4 10" stroke="#1f7a4d" stroke-width="1.6" fill="none"/>
+<circle cx="375" cy="218" r="10" fill="#1f7a4d"/><path d="M370 218 l4 4 l7 -8" stroke="#fff" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+<text x="230" y="324" text-anchor="middle" font-size="12" font-weight="700" fill="#1f7a4d">Basement / storage or utility space</text>
+<rect x="110" y="338" width="26" height="40" rx="3" fill="#e5f4ec" stroke="#1f7a4d" stroke-width="2"/><path d="M120.0 348 l-4 10 h7 l-4 10" stroke="#1f7a4d" stroke-width="1.6" fill="none"/>
+<circle cx="160" cy="358" r="10" fill="#1f7a4d"/><path d="M155 358 l4 4 l7 -8" stroke="#fff" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+<text x="290" y="358" text-anchor="middle" font-size="12" font-weight="700" fill="#1f7a4d">up to 40 kWh total</text>
+<text x="290" y="374" text-anchor="middle" font-size="10.5" fill="#1f7a4d">(utility closets, basements, storage)</text>
+<path d="M420 190 L500 150 L590 190" fill="none" stroke="#5b616b" stroke-width="4" stroke-linejoin="round"/>
+<rect x="420" y="190" width="170" height="110" fill="#fff" stroke="#5b616b" stroke-width="2"/>
+<text x="505" y="210" text-anchor="middle" font-size="12" font-weight="700" fill="#1f7a4d">Attached garage</text>
+<text x="505" y="224" text-anchor="middle" font-size="10.5" fill="#1f7a4d">up to 80 kWh total</text>
+<path d="M470 292 v-22 l14 -16 h46 l14 16 v22 z" fill="#e6ecf5" stroke="#1d3557" stroke-width="1.5"/><circle cx="487" cy="294" r="7" fill="#1f2328"/><circle cx="528" cy="294" r="7" fill="#1f2328"/>
+<rect x="428" y="238" width="26" height="40" rx="3" fill="#e5f4ec" stroke="#1f7a4d" stroke-width="2"/><path d="M438.0 248 l-4 10 h7 l-4 10" stroke="#1f7a4d" stroke-width="1.6" fill="none"/>
+<circle cx="441" cy="224" r="10" fill="#1f7a4d"/><path d="M436 224 l4 4 l7 -8" stroke="#fff" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+<rect x="458" y="266" width="6" height="34" fill="#e09a10" stroke="#9a6400"/>
+<text x="424" y="316" font-size="10" fill="#9a6400">bollard: impact protection</text>
+<rect x="596" y="220" width="26" height="40" rx="3" fill="#e5f4ec" stroke="#1f7a4d" stroke-width="2"/><path d="M606.0 230 l-4 10 h7 l-4 10" stroke="#1f7a4d" stroke-width="1.6" fill="none"/>
+<circle cx="609" cy="205" r="10" fill="#1f7a4d"/><path d="M604 205 l4 4 l7 -8" stroke="#fff" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+<text x="596" y="320" font-size="10.5" font-weight="700" fill="#1f7a4d">Exterior wall:</text><text x="596" y="333" font-size="10.5" fill="#1f7a4d">80 kWh total</text>
+<rect x="650" y="296" width="50" height="6" fill="#c0c4ca"/>
+<rect x="662" y="256" width="26" height="40" rx="3" fill="#e5f4ec" stroke="#1f7a4d" stroke-width="2"/><path d="M672.0 266 l-4 10 h7 l-4 10" stroke="#1f7a4d" stroke-width="1.6" fill="none"/>
+<circle cx="675" cy="242" r="10" fill="#1f7a4d"/><path d="M670 242 l4 4 l7 -8" stroke="#fff" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+<text x="678" y="208" text-anchor="middle" font-size="10.5" font-weight="700" fill="#1f7a4d">Outdoors on</text><text x="678" y="221" text-anchor="middle" font-size="10.5" font-weight="700" fill="#1f7a4d">the ground</text><text x="704" y="366" text-anchor="end" font-size="10.5" fill="#1f7a4d">Ground: 80 kWh total</text>
+<rect x="440" y="44" width="268" height="96" rx="8" fill="#fff" stroke="#e4dccb"/>
+<text x="452" y="64" font-size="11" fill="#1f2328"><tspan font-weight="700">Each unit:</tspan> 20 kWh maximum</text>
+<text x="452" y="80" font-size="11" fill="#1f2328"><tspan font-weight="700">Spacing:</tspan> 3 ft between units, unless</text>
+<text x="452" y="96" font-size="11" fill="#1f2328"><tspan font-weight="700"></tspan> UL 9540A data supports less</text>
+<text x="452" y="112" font-size="11" fill="#1f2328"><tspan font-weight="700">Also allowed:</tspan> detached garages and</text>
+<text x="452" y="128" font-size="11" fill="#1f2328"><tspan font-weight="700"></tspan> accessory structures (80 kWh)</text>
+<text x="20" y="426" font-size="10.5" fill="#5b616b">Model-code baseline only. Local amendments, fire department policy and the manufacturer manual can be stricter.</text>
+</svg>

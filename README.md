@@ -1,0 +1,25 @@
+# The Solar Installer's Handbook
+
+An interactive, book-style field guide that takes a beginner solar PV installer toward professional: safety, electrical theory, NEC 690/705, string sizing, grounding, interconnection, batteries, commissioning and certification.
+
+## Open it
+Open `index.html` in any browser. No server or internet connection is required (fonts load from Google Fonts when online).
+
+## Sections
+- **Handbook**: 18 illustrated chapters with quizzes, calculators and glossary pop-ups
+- **Keystone Steps**: the 10-step install sequence with checklists, gates and image guides
+- **Refresher**: unlimited practice problems with 5-step worked solutions
+- **Sun & Energy**: sun angle, irradiance, heat and kWh estimator with every formula shown
+- **Reference**: glossary, formula sheet, NEC quick reference, training directory, sources
+
+## Add or change content
+1. Edit or add Markdown in `content/chapters/` or `content/reference/`, and glossary terms in `content/glossary/*.json`
+2. Add images to `images/`
+3. Run `npm install` once, then `node tools/build.js`
+4. Reload `index.html`
+
+See **AUTHORING.md** for the full syntax: callouts, figures, quizzes, calculator widgets and glossary terms.
+
+Progress, checklists and scores are saved in your browser (localStorage) only.
+
+*This handbook supplements hands-on training under qualified supervision. It does not replace it. Always follow the NEC edition your AHJ has adopted and the manufacturer's instructions.*

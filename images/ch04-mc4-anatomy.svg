@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 360" font-family="Inter, system-ui, sans-serif">
+  <title>Exploded view of an MC4-style PV connector pair</title>
+  <rect width="720" height="360" fill="#ffffff"/>
+  <!-- FEMALE side (top row): cable, cap nut, seal, housing, socket contact -->
+  <text x="20" y="34" font-size="14" font-weight="700" fill="#1d3557">Female connector (housing with socket contact)</text>
+  <!-- cable -->
+  <rect x="20" y="78" width="110" height="14" rx="7" fill="#1f2328"/>
+  <rect x="124" y="81" width="20" height="8" fill="#e09a10"/>
+  <!-- crimped socket contact -->
+  <rect x="150" y="76" width="34" height="18" rx="3" fill="#e4dccb" stroke="#5b616b"/>
+  <rect x="184" y="79" width="40" height="12" rx="2" fill="#e4dccb" stroke="#5b616b"/>
+  <line x1="158" y1="76" x2="158" y2="94" stroke="#5b616b"/><line x1="166" y1="76" x2="166" y2="94" stroke="#5b616b"/>
+  <!-- cap nut -->
+  <rect x="246" y="66" width="44" height="38" rx="4" fill="#1f2328"/>
+  <g stroke="#5b616b"><line x1="254" y1="66" x2="254" y2="104"/><line x1="262" y1="66" x2="262" y2="104"/><line x1="270" y1="66" x2="270" y2="104"/><line x1="278" y1="66" x2="278" y2="104"/></g>
+  <!-- seal -->
+  <rect x="304" y="72" width="22" height="26" rx="4" fill="#e09a10"/>
+  <!-- female housing -->
+  <path d="M340,62 h120 l20,10 v26 l-20,10 h-120 z" fill="#1f2328"/>
+  <rect x="482" y="74" width="50" height="22" rx="3" fill="#1f2328"/>
+  <rect x="440" y="58" width="10" height="8" fill="#1f2328"/><rect x="440" y="104" width="10" height="8" fill="#1f2328"/>
+  <text x="408" y="90" font-size="11" font-weight="700" fill="#ffffff" text-anchor="middle">−/+ housing</text>
+  <!-- labels female -->
+  <g font-size="11" fill="#5b616b" text-anchor="middle">
+    <text x="75" y="120">PV wire</text>
+    <text x="187" y="120">Socket contact</text>
+    <text x="187" y="134">(crimped on)</text>
+    <text x="268" y="120">Cap nut</text>
+    <text x="315" y="120">Seal</text>
+    <text x="440" y="132">Housing (contact clicks in)</text>
+  </g>
+
+  <!-- MALE side (middle row) -->
+  <text x="20" y="178" font-size="14" font-weight="700" fill="#1d3557">Male connector (housing with pin contact and locking latches)</text>
+  <rect x="20" y="222" width="110" height="14" rx="7" fill="#1f2328"/>
+  <rect x="124" y="225" width="20" height="8" fill="#e09a10"/>
+  <rect x="150" y="220" width="34" height="18" rx="3" fill="#e4dccb" stroke="#5b616b"/>
+  <rect x="184" y="225" width="44" height="8" rx="3" fill="#e4dccb" stroke="#5b616b"/>
+  <line x1="158" y1="220" x2="158" y2="238" stroke="#5b616b"/><line x1="166" y1="220" x2="166" y2="238" stroke="#5b616b"/>
+  <rect x="246" y="210" width="44" height="38" rx="4" fill="#1f2328"/>
+  <g stroke="#5b616b"><line x1="254" y1="210" x2="254" y2="248"/><line x1="262" y1="210" x2="262" y2="248"/><line x1="270" y1="210" x2="270" y2="248"/><line x1="278" y1="210" x2="278" y2="248"/></g>
+  <rect x="304" y="216" width="22" height="26" rx="4" fill="#e09a10"/>
+  <path d="M340,208 h110 v42 h-110 z" fill="#1f2328"/>
+  <!-- latches -->
+  <path d="M450,210 l60,-6 l6,10 l-66,4 z" fill="#1f2328"/>
+  <path d="M450,248 l60,6 l6,-10 l-66,-4 z" fill="#1f2328"/>
+  <rect x="450" y="219" width="60" height="20" rx="3" fill="#1f2328"/>
+  <circle cx="512" cy="229" r="5" fill="#e4dccb"/>
+  <text x="395" y="234" font-size="11" font-weight="700" fill="#ffffff" text-anchor="middle">housing</text>
+  <g font-size="11" fill="#5b616b" text-anchor="middle">
+    <text x="75" y="264">PV wire</text>
+    <text x="189" y="264">Pin contact</text>
+    <text x="189" y="278">(crimped on)</text>
+    <text x="268" y="264">Cap nut</text>
+    <text x="315" y="264">Seal</text>
+    <text x="480" y="272">Locking latches</text>
+  </g>
+
+  <!-- right-hand notes -->
+  <rect x="548" y="50" width="156" height="226" rx="10" fill="#e6ecf5"/>
+  <text x="560" y="74" font-size="13" font-weight="700" fill="#1d3557">Field assembly</text>
+  <g font-size="11" fill="#1f2328">
+    <text x="560" y="96">1 Strip to exact length</text>
+    <text x="560" y="116">2 Crimp with the maker's</text>
+    <text x="572" y="130">specified tool and die</text>
+    <text x="560" y="150">3 Push contact into</text>
+    <text x="572" y="164">housing until it clicks</text>
+    <text x="560" y="184">4 Torque cap nut with</text>
+    <text x="572" y="198">the maker's tools</text>
+    <text x="560" y="218">5 Mate until latched;</text>
+    <text x="572" y="232">pull-test</text>
+  </g>
+  <text x="560" y="258" font-size="11" font-weight="700" fill="#b42318">Same brand &amp; type only</text>
+
+  <!-- bottom warning bar -->
+  <rect x="20" y="300" width="684" height="44" rx="8" fill="#f3eee2"/>
+  <text x="36" y="320" font-size="12" font-weight="700" fill="#b42318">Never mate different brands, even if they latch.</text>
+  <text x="36" y="336" font-size="12" fill="#1f2328">Never unplug under load: shut down and confirm 0 A with a DC clamp meter first.</text>
+</svg>

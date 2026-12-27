@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 470" font-family="Inter, system-ui, sans-serif">
+<title>Flashing layering cross-section: correct lapping sheds water over the penetration; flashing on top of the upper course lets water in</title>
+<rect width="720" height="470" fill="#fff"/>
+<defs><clipPath id="cp"><rect x="0" y="0" width="700" height="220"/></clipPath><marker id="wa" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#47689a"/></marker></defs>
+<text x="20" y="26" font-size="14" font-weight="700" fill="#1f7a4d">✓ Correct: flashing lapped like a shingle</text>
+<g transform="translate(10 40)" clip-path="url(#cp)">
+<rect x="0" y="120" width="680" height="14" fill="#e9dcc0" stroke="#8a6a44"/>
+<rect x="0" y="117" width="680" height="3" fill="#5b616b"/>
+<rect x="428.5" y="134" width="34" height="60" fill="#f3eee2" stroke="#8a6a44"/>
+<path d="M675 104 L945 91 L945 104 L675 117 Z" fill="#6b6f76" stroke="#1f2328" stroke-width="1"/>
+<path d="M540 104 L810 91 L810 104 L540 117 Z" fill="#6b6f76" stroke="#1f2328" stroke-width="1"/>
+<path d="M405 104 L675 91 L675 104 L405 117 Z" fill="#6b6f76" stroke="#1f2328" stroke-width="1"/>
+<path d="M270 104 L540 91 L540 104 L270 117 Z" fill="#6b6f76" stroke="#1f2328" stroke-width="1"/>
+<path d="M344.25 98.925 L519.75 90.475" stroke="#c0c4ca" stroke-width="4"/>
+<path d="M344.25 96.925 L519.75 88.475" stroke="#5b616b" stroke-width="0.8"/>
+<path d="M135 104 L405 91 L405 104 L135 117 Z" fill="#6b6f76" stroke="#1f2328" stroke-width="1"/>
+<path d="M0 104 L270 91 L270 104 L0 117 Z" fill="#6b6f76" stroke="#1f2328" stroke-width="1"/>
+<path d="M-135 104 L135 91 L135 104 L-135 117 Z" fill="#6b6f76" stroke="#1f2328" stroke-width="1"/>
+<path d="M344.25 98.925 L405 96.0" stroke="#ffffff" stroke-width="1.5" stroke-dasharray="4 3"/>
+<rect x="423.5" y="75.55" width="44" height="16" fill="#c0c4ca" stroke="#1f2328"/>
+<rect x="441.5" y="67.55" width="8" height="112.45" fill="#9aa0a8" stroke="#1f2328"/>
+<rect x="436.5" y="61.55" width="18" height="7" fill="#5b616b"/>
+<ellipse cx="445.5" cy="94.55" rx="14" ry="3" fill="#e09a10"/>
+<path d="M40.5 90.05 L265.95 79.195 Q274.04999999999995 79.0 278.1 85.11 L399.6 79.25999999999999 Q405.0 79.0 410.4 81.24 L415.5 80.99444444444444 Q445.5 57.55 475.5 78.10555555555555 L534.6 79.25999999999999 Q540.0 79.0 545.4 85.24 L661.5 79.65" fill="none" stroke="#47689a" stroke-width="2.5" stroke-dasharray="7 4" marker-end="url(#wa)"/>
+</g>
+<text x="250" y="78" font-size="11.5" font-weight="700" fill="#47689a">Rain always flows OVER each joint, never under it</text>
+<text x="20" y="190" font-size="11.5" fill="#1f2328"><tspan font-weight="700">Upper edge</tspan> tucked UNDER the course above (dashed)</text>
+<line x1="200" y1="179" x2="361" y2="146" stroke="#1f2328" stroke-width="0.8"/>
+<text x="430" y="200" font-size="11.5" fill="#1f2328"><tspan font-weight="700">Lower edge</tspan> lies ON TOP of the shingle below</text>
+<line x1="520" y1="188" x2="523" y2="152" stroke="#1f2328" stroke-width="0.8"/>
+<text x="20" y="214" font-size="11.5" fill="#9a6400"><tspan font-weight="700">Sealant</tspan> at the penetration (amber) is a backup, not the main defense</text>
+<text x="20" y="232" font-size="11" fill="#5b616b">Mount sits on the flashing over the exposed part of a shingle, lagged into the rafter below.</text>
+<line x1="20" y1="246" x2="700" y2="246" stroke="#e4dccb"/>
+<text x="20" y="272" font-size="14" font-weight="700" fill="#b42318">✗ Wrong: flashing laid on top of the upper shingle</text>
+<g transform="translate(10 286)" clip-path="url(#cp)">
+<rect x="0" y="120" width="680" height="14" fill="#e9dcc0" stroke="#8a6a44"/>
+<rect x="0" y="117" width="680" height="3" fill="#5b616b"/>
+<rect x="428.5" y="134" width="34" height="60" fill="#f3eee2" stroke="#8a6a44"/>
+<path d="M675 104 L945 91 L945 104 L675 117 Z" fill="#6b6f76" stroke="#1f2328" stroke-width="1"/>
+<path d="M540 104 L810 91 L810 104 L540 117 Z" fill="#6b6f76" stroke="#1f2328" stroke-width="1"/>
+<path d="M405 104 L675 91 L675 104 L405 117 Z" fill="#6b6f76" stroke="#1f2328" stroke-width="1"/>
+<path d="M270 104 L540 91 L540 104 L270 117 Z" fill="#6b6f76" stroke="#1f2328" stroke-width="1"/>
+<path d="M135 104 L405 91 L405 104 L135 117 Z" fill="#6b6f76" stroke="#1f2328" stroke-width="1"/>
+<path d="M0 104 L270 91 L270 104 L0 117 Z" fill="#6b6f76" stroke="#1f2328" stroke-width="1"/>
+<path d="M-135 104 L135 91 L135 104 L-135 117 Z" fill="#6b6f76" stroke="#1f2328" stroke-width="1"/>
+<path d="M344.25 91.925 L405 89.0 L405 95.5 L519.75 89.975" fill="none" stroke="#c0c4ca" stroke-width="4"/>
+<rect x="423.5" y="75.55" width="44" height="16" fill="#c0c4ca" stroke="#1f2328"/>
+<rect x="441.5" y="67.55" width="8" height="112.45" fill="#9aa0a8" stroke="#1f2328"/>
+<rect x="436.5" y="61.55" width="18" height="7" fill="#5b616b"/>
+<path d="M40.5 90.05 L267.3 79.13 Q278.1 81.0 283.5 86.85 L338.25 85.925 L352.25 96.53981481481482 L405 94.5 L439.5 96.55 L439.5 150" fill="none" stroke="#47689a" stroke-width="2.5" stroke-dasharray="7 4" marker-end="url(#wa)"/>
+<path d="M415.5 118 l22 22 M437.5 118 l-22 22" stroke="#b42318" stroke-width="3.5" stroke-linecap="round"/>
+</g>
+<text x="40" y="452" font-size="11.5" fill="#b42318"><tspan font-weight="700">Water runs under the flashing's exposed upper edge</tspan> and follows the lag into the deck and attic.</text>
+<text x="700" y="26" text-anchor="end" font-size="11" fill="#5b616b">uphill ← → downhill (eave)</text>
+</svg>

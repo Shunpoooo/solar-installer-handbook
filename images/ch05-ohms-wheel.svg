@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 400" font-family="Inter, system-ui, sans-serif">
+  <title>Ohm's law and power formula wheel</title>
+  <rect width="720" height="400" fill="#fff"/>
+  <g transform="translate(250 200)">
+    <!-- quadrants -->
+    <path d="M0 0 L0 -180 A180 180 0 0 1 180 0 Z" fill="#fdf0d2" stroke="#fff" stroke-width="3"/>
+    <path d="M0 0 L180 0 A180 180 0 0 1 0 180 Z" fill="#e6ecf5" stroke="#fff" stroke-width="3"/>
+    <path d="M0 0 L0 180 A180 180 0 0 1 -180 0 Z" fill="#e5f4ec" stroke="#fff" stroke-width="3"/>
+    <path d="M0 0 L-180 0 A180 180 0 0 1 0 -180 Z" fill="#f3eee2" stroke="#fff" stroke-width="3"/>
+    <circle r="62" fill="#fff" stroke="#e4dccb" stroke-width="2"/>
+    <line x1="-62" y1="0" x2="62" y2="0" stroke="#e4dccb" stroke-width="2"/>
+    <line x1="0" y1="-62" x2="0" y2="62" stroke="#e4dccb" stroke-width="2"/>
+    <text x="-24" y="-20" text-anchor="middle" font-size="26" font-weight="700" fill="#1f2328">R</text>
+    <text x="26" y="-20" text-anchor="middle" font-size="26" font-weight="700" fill="#9a6400">P</text>
+    <text x="26" y="40" text-anchor="middle" font-size="26" font-weight="700" fill="#1d3557">I</text>
+    <text x="-24" y="40" text-anchor="middle" font-size="26" font-weight="700" fill="#1f7a4d">V</text>
+    <!-- P quadrant (top right) -->
+    <g font-size="14" font-weight="600" fill="#9a6400" text-anchor="middle">
+      <text x="72" y="-118">V × I</text>
+      <text x="112" y="-78">I² × R</text>
+      <text x="138" y="-36">V² ÷ R</text>
+    </g>
+    <!-- I quadrant (bottom right) -->
+    <g font-size="14" font-weight="600" fill="#1d3557" text-anchor="middle">
+      <text x="138" y="46">V ÷ R</text>
+      <text x="112" y="92">P ÷ V</text>
+      <text x="74" y="136">√(P ÷ R)</text>
+    </g>
+    <!-- V quadrant (bottom left) -->
+    <g font-size="14" font-weight="600" fill="#1f7a4d" text-anchor="middle">
+      <text x="-138" y="46">I × R</text>
+      <text x="-112" y="92">P ÷ I</text>
+      <text x="-74" y="136">√(P × R)</text>
+    </g>
+    <!-- R quadrant (top left) -->
+    <g font-size="14" font-weight="600" fill="#1f2328" text-anchor="middle">
+      <text x="-72" y="-118">V ÷ I</text>
+      <text x="-112" y="-78">V² ÷ P</text>
+      <text x="-138" y="-36">P ÷ I²</text>
+    </g>
+  </g>
+  <!-- legend -->
+  <g font-size="13">
+    <text x="470" y="60" font-size="14" font-weight="700" fill="#1d3557">How to read the wheel</text>
+    <text x="470" y="84" fill="#1f2328">Find the quantity you want in the</text>
+    <text x="470" y="102" fill="#1f2328">center, then pick the formula in its</text>
+    <text x="470" y="120" fill="#1f2328">slice that uses the two values you know.</text>
+    <rect x="470" y="142" width="14" height="14" rx="3" fill="#e5f4ec" stroke="#1f7a4d"/>
+    <text x="492" y="154" fill="#1f2328"><tspan font-weight="700">V</tspan> voltage, volts (V)</text>
+    <rect x="470" y="166" width="14" height="14" rx="3" fill="#e6ecf5" stroke="#1d3557"/>
+    <text x="492" y="178" fill="#1f2328"><tspan font-weight="700">I</tspan> current, amperes (A)</text>
+    <rect x="470" y="190" width="14" height="14" rx="3" fill="#f3eee2" stroke="#1f2328"/>
+    <text x="492" y="202" fill="#1f2328"><tspan font-weight="700">R</tspan> resistance, ohms (Ω)</text>
+    <rect x="470" y="214" width="14" height="14" rx="3" fill="#fdf0d2" stroke="#9a6400"/>
+    <text x="492" y="226" fill="#1f2328"><tspan font-weight="700">P</tspan> power, watts (W)</text>
+    <rect x="470" y="252" width="230" height="96" rx="8" fill="#f3eee2"/>
+    <text x="484" y="274" font-weight="700" fill="#9a6400">Example</text>
+    <text x="484" y="294" fill="#1f2328">Heater: 240 V, 9.6 Ω</text>
+    <text x="484" y="314" fill="#1f2328">I = V ÷ R = 240 ÷ 9.6 = 25 A</text>
+    <text x="484" y="334" fill="#1f2328">P = V × I = 240 × 25 = 6,000 W</text>
+  </g>
+</svg>

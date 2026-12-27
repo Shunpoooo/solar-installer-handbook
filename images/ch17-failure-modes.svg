@@ -1,0 +1,106 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 470" font-family="Inter, system-ui, sans-serif">
+<title>Common PV failure modes: hot spot, snail trails, burned connector, PID, critter damage, inverter fault</title>
+<rect width="720" height="470" fill="#fff"/>
+<defs><radialGradient id="hot"><stop offset="0" stop-color="#fff3c4"/><stop offset="0.35" stop-color="#e09a10"/><stop offset="1" stop-color="#b42318" stop-opacity="0"/></radialGradient></defs>
+<rect x="12" y="12" width="224" height="214" rx="9" fill="#fff" stroke="#e4dccb" stroke-width="1.5"/>
+<text x="24" y="34" font-size="12.5" font-weight="700" fill="#1d3557">1 · Hot spot</text>
+<text x="24" y="214" font-size="10.5" fill="#5b616b"><tspan font-weight="700" fill="#1f2328">Find it:</tspan> thermal (IR) camera</text>
+<rect x="44" y="48" width="25" height="28" fill="#47689a"/>
+<rect x="71" y="48" width="25" height="28" fill="#47689a"/>
+<rect x="98" y="48" width="25" height="28" fill="#47689a"/>
+<rect x="125" y="48" width="25" height="28" fill="#47689a"/>
+<rect x="152" y="48" width="25" height="28" fill="#47689a"/>
+<rect x="179" y="48" width="25" height="28" fill="#47689a"/>
+<rect x="44" y="78" width="25" height="28" fill="#47689a"/>
+<rect x="71" y="78" width="25" height="28" fill="#47689a"/>
+<rect x="98" y="78" width="25" height="28" fill="#47689a"/>
+<rect x="125" y="78" width="25" height="28" fill="#47689a"/>
+<rect x="152" y="78" width="25" height="28" fill="#47689a"/>
+<rect x="179" y="78" width="25" height="28" fill="#47689a"/>
+<rect x="44" y="108" width="25" height="28" fill="#47689a"/>
+<rect x="71" y="108" width="25" height="28" fill="#47689a"/>
+<rect x="98" y="108" width="25" height="28" fill="#47689a"/>
+<rect x="125" y="108" width="25" height="28" fill="#47689a"/>
+<rect x="152" y="108" width="25" height="28" fill="#47689a"/>
+<rect x="179" y="108" width="25" height="28" fill="#47689a"/>
+<rect x="44" y="138" width="25" height="28" fill="#47689a"/>
+<rect x="71" y="138" width="25" height="28" fill="#47689a"/>
+<rect x="98" y="138" width="25" height="28" fill="#47689a"/>
+<rect x="125" y="138" width="25" height="28" fill="#47689a"/>
+<rect x="152" y="138" width="25" height="28" fill="#47689a"/>
+<rect x="179" y="138" width="25" height="28" fill="#47689a"/>
+<circle cx="110" cy="92" r="26" fill="url(#hot)"/>
+<text x="124" y="188" text-anchor="middle" font-size="10" fill="#b42318">one cell much hotter than its neighbors</text>
+<rect x="248" y="12" width="224" height="214" rx="9" fill="#fff" stroke="#e4dccb" stroke-width="1.5"/>
+<text x="260" y="34" font-size="12.5" font-weight="700" fill="#1d3557">2 · Snail trails / microcracks</text>
+<text x="260" y="214" font-size="10.5" fill="#5b616b"><tspan font-weight="700" fill="#1f2328">Find it:</tspan> visual; EL imaging</text>
+<rect x="280" y="48" width="52" height="58" fill="#1d3557"/>
+<rect x="334" y="48" width="52" height="58" fill="#1d3557"/>
+<rect x="388" y="48" width="52" height="58" fill="#1d3557"/>
+<rect x="280" y="108" width="52" height="58" fill="#1d3557"/>
+<rect x="334" y="108" width="52" height="58" fill="#1d3557"/>
+<rect x="388" y="108" width="52" height="58" fill="#1d3557"/>
+<path d="M285 58 q10 8 18 4 t16 14 M303 62 q2 12 -6 22 M311 76 q12 -4 20 6" stroke="#c9b48f" stroke-width="2.2" fill="none"/>
+<path d="M339 118 q10 8 18 4 t16 14 M357 122 q2 12 -6 22 M365 136 q12 -4 20 6" stroke="#c9b48f" stroke-width="2.2" fill="none"/>
+<text x="360" y="188" text-anchor="middle" font-size="10" fill="#9a6400">dark lines follow cracks in the cells</text>
+<rect x="484" y="12" width="224" height="214" rx="9" fill="#fff" stroke="#e4dccb" stroke-width="1.5"/>
+<text x="496" y="34" font-size="12.5" font-weight="700" fill="#1d3557">3 · Failed connector</text>
+<text x="496" y="214" font-size="10.5" fill="#5b616b"><tspan font-weight="700" fill="#1f2328">Find it:</tspan> IR; arc-fault trip; smell</text>
+<rect x="524" y="92" width="60" height="24" rx="6" fill="#1f2328"/><rect x="584" y="94" width="50" height="20" rx="5" fill="#3a3d42"/><path d="M616 90 q8 -14 22 -4 q6 16 -6 30 q-14 6 -20 -4z" fill="#5b616b" opacity="0.9"/>
+<path d="M494 104 H524" stroke="#b42318" stroke-width="5"/><path d="M634 104 H674" stroke="#b42318" stroke-width="5"/>
+<circle cx="624" cy="104" r="16" fill="url(#hot)" opacity="0.9"/>
+<text x="596" y="162" text-anchor="middle" font-size="10" fill="#b42318">melted, discolored housing</text>
+<text x="596" y="176" text-anchor="middle" font-size="10" fill="#1f2328">cause: not fully mated, cross-mated</text>
+<text x="596" y="189" text-anchor="middle" font-size="10" fill="#1f2328">brands, bad crimp, water</text>
+<rect x="12" y="240" width="224" height="214" rx="9" fill="#fff" stroke="#e4dccb" stroke-width="1.5"/>
+<text x="24" y="262" font-size="12.5" font-weight="700" fill="#1d3557">4 · PID</text>
+<text x="24" y="442" font-size="10.5" fill="#5b616b"><tspan font-weight="700" fill="#1f2328">Find it:</tspan> string output drifting down; EL</text>
+<rect x="44" y="276" width="25" height="28" fill="#1f2328"/>
+<rect x="71" y="276" width="25" height="28" fill="#1f2328"/>
+<rect x="98" y="276" width="25" height="28" fill="#1f2328"/>
+<rect x="125" y="276" width="25" height="28" fill="#1f2328"/>
+<rect x="152" y="276" width="25" height="28" fill="#1f2328"/>
+<rect x="179" y="276" width="25" height="28" fill="#1f2328"/>
+<rect x="44" y="306" width="25" height="28" fill="#1f2328"/>
+<rect x="71" y="306" width="25" height="28" fill="#9aa0a8"/>
+<rect x="98" y="306" width="25" height="28" fill="#9aa0a8"/>
+<rect x="125" y="306" width="25" height="28" fill="#9aa0a8"/>
+<rect x="152" y="306" width="25" height="28" fill="#9aa0a8"/>
+<rect x="179" y="306" width="25" height="28" fill="#1f2328"/>
+<rect x="44" y="336" width="25" height="28" fill="#1f2328"/>
+<rect x="71" y="336" width="25" height="28" fill="#9aa0a8"/>
+<rect x="98" y="336" width="25" height="28" fill="#9aa0a8"/>
+<rect x="125" y="336" width="25" height="28" fill="#9aa0a8"/>
+<rect x="152" y="336" width="25" height="28" fill="#9aa0a8"/>
+<rect x="179" y="336" width="25" height="28" fill="#1f2328"/>
+<rect x="44" y="366" width="25" height="28" fill="#1f2328"/>
+<rect x="71" y="366" width="25" height="28" fill="#1f2328"/>
+<rect x="98" y="366" width="25" height="28" fill="#1f2328"/>
+<rect x="125" y="366" width="25" height="28" fill="#1f2328"/>
+<rect x="152" y="366" width="25" height="28" fill="#1f2328"/>
+<rect x="179" y="366" width="25" height="28" fill="#1f2328"/>
+<text x="124" y="405" text-anchor="middle" font-size="10" fill="#1f2328">EL image: dark (weak) cells near the</text><text x="124" y="418" text-anchor="middle" font-size="10" fill="#1f2328">grounded frame, worst at one string end</text>
+<rect x="248" y="240" width="224" height="214" rx="9" fill="#fff" stroke="#e4dccb" stroke-width="1.5"/>
+<text x="260" y="262" font-size="12.5" font-weight="700" fill="#1d3557">5 · Critter damage</text>
+<text x="260" y="442" font-size="10.5" fill="#5b616b"><tspan font-weight="700" fill="#1f2328">Find it:</tspan> ground/insulation faults; look under</text>
+<rect x="268" y="280" width="184" height="14" fill="#1d3557"/><text x="360" y="291" text-anchor="middle" font-size="9" fill="#fff">module edge</text>
+<path d="M268 340 H343" stroke="#1f2328" stroke-width="6"/><path d="M343 340 h14" stroke="#c0c4ca" stroke-width="2"/><path d="M343 336 l4 4 l-4 4 M357 336 l-4 4 l4 4" stroke="#1f2328" stroke-width="1.5" fill="none"/><path d="M357 340 H448" stroke="#1f2328" stroke-width="6"/>
+<text x="350" y="328" text-anchor="middle" font-size="10" fill="#b42318">chewed insulation</text>
+<line x1="272" y1="358" x2="272" y2="390" stroke="#5b616b" stroke-width="1"/>
+<line x1="294" y1="358" x2="294" y2="390" stroke="#5b616b" stroke-width="1"/>
+<line x1="316" y1="358" x2="316" y2="390" stroke="#5b616b" stroke-width="1"/>
+<line x1="338" y1="358" x2="338" y2="390" stroke="#5b616b" stroke-width="1"/>
+<line x1="360" y1="358" x2="360" y2="390" stroke="#5b616b" stroke-width="1"/>
+<line x1="382" y1="358" x2="382" y2="390" stroke="#5b616b" stroke-width="1"/>
+<line x1="404" y1="358" x2="404" y2="390" stroke="#5b616b" stroke-width="1"/>
+<line x1="426" y1="358" x2="426" y2="390" stroke="#5b616b" stroke-width="1"/>
+<line x1="268" y1="358" x2="448" y2="358" stroke="#5b616b"/><line x1="268" y1="374" x2="448" y2="374" stroke="#5b616b"/><line x1="268" y1="390" x2="448" y2="390" stroke="#5b616b"/>
+<text x="360" y="408" text-anchor="middle" font-size="10" fill="#1f7a4d">fix: repair wiring + critter guard mesh</text>
+<rect x="484" y="240" width="224" height="214" rx="9" fill="#fff" stroke="#e4dccb" stroke-width="1.5"/>
+<text x="496" y="262" font-size="12.5" font-weight="700" fill="#1d3557">6 · Inverter fault</text>
+<text x="496" y="442" font-size="10.5" fill="#5b616b"><tspan font-weight="700" fill="#1f2328">Find it:</tspan> monitoring alert; fault code</text>
+<rect x="536" y="276" width="120" height="120" rx="8" fill="#f3eee2" stroke="#1d3557" stroke-width="2"/>
+<rect x="550" y="292" width="92" height="44" rx="3" fill="#1f2328"/><text x="596" y="310" text-anchor="middle" font-size="10" font-weight="700" fill="#e09a10">FAULT</text><text x="596" y="326" text-anchor="middle" font-size="9" fill="#fdf0d2">Isolation / GFDI</text>
+<circle cx="564" cy="356" r="6" fill="#b42318"/><circle cx="582" cy="356" r="6" fill="#c0c4ca"/>
+<text x="596" y="416" text-anchor="middle" font-size="10" fill="#5b616b">also: grid V/Hz, arc fault, over-temp</text>
+</svg>

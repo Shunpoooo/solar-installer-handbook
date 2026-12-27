@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 360" font-family="Inter, system-ui, sans-serif">
+  <title>Series circuit versus parallel circuit with a 12 V source and 4 ohm and 6 ohm resistors</title>
+  <rect width="720" height="360" fill="#fff"/>
+  <defs>
+    <marker id="sp5-ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#1d3557"/></marker>
+    <g id="sp5-src">
+      <rect x="-26" y="-30" width="52" height="60" rx="6" fill="#fdf0d2" stroke="#9a6400" stroke-width="2"/>
+      <text x="0" y="-8" text-anchor="middle" font-size="13" font-weight="700" fill="#b42318">+</text>
+      <text x="0" y="8" text-anchor="middle" font-size="12" font-weight="700" fill="#1f2328">12 V</text>
+      <text x="0" y="24" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2328">−</text>
+    </g>
+  </defs>
+  <text x="180" y="28" text-anchor="middle" font-size="14" font-weight="700" fill="#1d3557">SERIES: one path</text>
+  <text x="540" y="28" text-anchor="middle" font-size="14" font-weight="700" fill="#1d3557">PARALLEL: several paths</text>
+  <line x1="360" y1="20" x2="360" y2="340" stroke="#e4dccb" stroke-width="1.5" stroke-dasharray="4 4"/>
+
+  <!-- SERIES -->
+  <path d="M70 120 V70 H290 V95" fill="none" stroke="#b42318" stroke-width="3"/>
+  <path d="M290 145 V175" fill="none" stroke="#1f2328" stroke-width="3"/>
+  <path d="M290 225 V250 H70 V180" fill="none" stroke="#1f2328" stroke-width="3"/>
+  <use href="#sp5-src" x="70" y="150"/>
+  <rect x="276" y="95" width="28" height="50" rx="3" fill="#f3eee2" stroke="#1f2328" stroke-width="2"/>
+  <text x="314" y="124" font-size="12" font-weight="700" fill="#1f2328">4 Ω</text>
+  <rect x="276" y="175" width="28" height="50" rx="3" fill="#f3eee2" stroke="#1f2328" stroke-width="2"/>
+  <text x="314" y="204" font-size="12" font-weight="700" fill="#1f2328">6 Ω</text>
+  <line x1="140" y1="60" x2="220" y2="60" stroke="#1d3557" stroke-width="2" marker-end="url(#sp5-ar)"/>
+  <text x="180" y="52" text-anchor="middle" font-size="11" fill="#1d3557">same 1.2 A everywhere</text>
+  <text x="246" y="124" text-anchor="end" font-size="11" fill="#5b616b">drops 4.8 V</text>
+  <text x="246" y="204" text-anchor="end" font-size="11" fill="#5b616b">drops 7.2 V</text>
+  <g font-size="12">
+    <rect x="30" y="270" width="300" height="76" rx="8" fill="#e6ecf5"/>
+    <text x="44" y="290" fill="#1f2328"><tspan font-weight="700">R total</tspan> = 4 + 6 = 10 Ω</text>
+    <text x="44" y="309" fill="#1f2328"><tspan font-weight="700">I</tspan> = 12 V ÷ 10 Ω = 1.2 A</text>
+    <text x="44" y="328" fill="#1f2328">Voltages add: 4.8 V + 7.2 V = 12 V</text>
+  </g>
+
+  <!-- PARALLEL -->
+  <path d="M430 120 V70 H640 V95" fill="none" stroke="#b42318" stroke-width="3"/>
+  <path d="M540 70 V95" fill="none" stroke="#b42318" stroke-width="3"/>
+  <path d="M640 145 V250 H430 V180" fill="none" stroke="#1f2328" stroke-width="3"/>
+  <path d="M540 145 V250" fill="none" stroke="#1f2328" stroke-width="3"/>
+  <circle cx="540" cy="70" r="4" fill="#b42318"/><circle cx="540" cy="250" r="4" fill="#1f2328"/>
+  <use href="#sp5-src" x="430" y="150"/>
+  <rect x="526" y="95" width="28" height="50" rx="3" fill="#f3eee2" stroke="#1f2328" stroke-width="2"/>
+  <text x="562" y="124" font-size="12" font-weight="700" fill="#1f2328">4 Ω</text>
+  <rect x="626" y="95" width="28" height="50" rx="3" fill="#f3eee2" stroke="#1f2328" stroke-width="2"/>
+  <text x="662" y="124" font-size="12" font-weight="700" fill="#1f2328">6 Ω</text>
+  <text x="548" y="168" font-size="11" font-weight="700" fill="#1d3557">3 A</text>
+  <text x="648" y="168" font-size="11" font-weight="700" fill="#1d3557">2 A</text>
+  <text x="470" y="60" font-size="11" fill="#1d3557">5 A total from source</text>
+  <text x="590" y="200" text-anchor="middle" font-size="11" fill="#5b616b">each branch</text><text x="590" y="214" text-anchor="middle" font-size="11" fill="#5b616b">sees 12 V</text>
+  <g font-size="12">
+    <rect x="390" y="270" width="300" height="76" rx="8" fill="#e5f4ec"/>
+    <text x="404" y="290" fill="#1f2328">Branch currents: 12÷4 = 3 A, 12÷6 = 2 A</text>
+    <text x="404" y="309" fill="#1f2328"><tspan font-weight="700">Currents add:</tspan> 3 A + 2 A = 5 A</text>
+    <text x="404" y="328" fill="#1f2328"><tspan font-weight="700">R total</tspan> = (4×6)÷(4+6) = 2.4 Ω</text>
+  </g>
+</svg>

@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 250" font-family="Inter, system-ui, sans-serif">
+<title>Typical utility interconnection process from application to permission to operate</title>
+<rect width="720" height="250" fill="#ffffff"/>
+<defs><marker id="m" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#5b616b"/></marker></defs>
+<text x="20" y="30" font-size="14" font-weight="700" fill="#1f2328">Typical interconnection sequence (varies by utility and state)</text>
+<rect x="14" y="50" width="124" height="120" rx="10" fill="#e6ecf5" stroke="#1d3557" stroke-width="1.5"/>
+<circle cx="76.0" cy="76" r="14" fill="#1d3557"/><text x="76.0" y="81" text-anchor="middle" font-size="13" font-weight="700" fill="#ffffff">1</text>
+<text x="76.0" y="112" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2328">Application</text>
+<text x="76.0" y="134" text-anchor="middle" font-size="11" fill="#5b616b">one-line, site plan,</text>
+<text x="76.0" y="149" text-anchor="middle" font-size="11" fill="#5b616b">datasheets, UL 1741 SB</text>
+<line x1="139" y1="110" x2="150" y2="110" stroke="#5b616b" stroke-width="2" marker-end="url(#m)"/>
+<rect x="151" y="50" width="124" height="120" rx="10" fill="#e6ecf5" stroke="#1d3557" stroke-width="1.5"/>
+<circle cx="213.0" cy="76" r="14" fill="#1d3557"/><text x="213.0" y="81" text-anchor="middle" font-size="13" font-weight="700" fill="#ffffff">2</text>
+<text x="213.0" y="112" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2328">OK to install</text>
+<text x="213.0" y="134" text-anchor="middle" font-size="11" fill="#5b616b">utility screens the</text>
+<text x="213.0" y="149" text-anchor="middle" font-size="11" fill="#5b616b">feeder; may set limits</text>
+<line x1="276" y1="110" x2="287" y2="110" stroke="#5b616b" stroke-width="2" marker-end="url(#m)"/>
+<rect x="288" y="50" width="124" height="120" rx="10" fill="#f3eee2" stroke="#5b616b" stroke-width="1.5"/>
+<circle cx="350.0" cy="76" r="14" fill="#5b616b"/><text x="350.0" y="81" text-anchor="middle" font-size="13" font-weight="700" fill="#ffffff">3</text>
+<text x="350.0" y="112" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2328">Install + AHJ</text>
+<text x="350.0" y="134" text-anchor="middle" font-size="11" fill="#5b616b">permit, build,</text>
+<text x="350.0" y="149" text-anchor="middle" font-size="11" fill="#5b616b">inspection sign-off</text>
+<line x1="413" y1="110" x2="424" y2="110" stroke="#5b616b" stroke-width="2" marker-end="url(#m)"/>
+<rect x="425" y="50" width="124" height="120" rx="10" fill="#fdf0d2" stroke="#9a6400" stroke-width="1.5"/>
+<circle cx="487.0" cy="76" r="14" fill="#9a6400"/><text x="487.0" y="81" text-anchor="middle" font-size="13" font-weight="700" fill="#ffffff">4</text>
+<text x="487.0" y="112" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2328">Meter / witness</text>
+<text x="487.0" y="134" text-anchor="middle" font-size="11" fill="#5b616b">bi-directional meter;</text>
+<text x="487.0" y="149" text-anchor="middle" font-size="11" fill="#5b616b">some utilities witness</text>
+<line x1="550" y1="110" x2="561" y2="110" stroke="#5b616b" stroke-width="2" marker-end="url(#m)"/>
+<rect x="562" y="50" width="124" height="120" rx="10" fill="#e5f4ec" stroke="#1f7a4d" stroke-width="1.5"/>
+<circle cx="624.0" cy="76" r="14" fill="#1f7a4d"/><text x="624.0" y="81" text-anchor="middle" font-size="13" font-weight="700" fill="#ffffff">5</text>
+<text x="624.0" y="112" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2328">PTO</text>
+<text x="624.0" y="134" text-anchor="middle" font-size="11" fill="#5b616b">Permission to Operate:</text>
+<text x="624.0" y="149" text-anchor="middle" font-size="11" fill="#5b616b">normal export begins</text>
+<rect x="14" y="186" width="692" height="50" rx="8" fill="#fbe9e7" stroke="#b42318"/>
+<text x="360" y="207" text-anchor="middle" font-size="12" font-weight="700" fill="#b42318">Don't energize for normal export before PTO.</text>
+<text x="360" y="225" text-anchor="middle" font-size="11" fill="#1f2328">Passing the AHJ inspection is required, but the utility's written Permission to Operate is what allows export.</text>
+</svg>

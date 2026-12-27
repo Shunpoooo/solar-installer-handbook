@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 400" font-family="Inter, system-ui, sans-serif">
+<title>Section through a shingle roof showing rafters, deck, shingles and a flashed L-foot lagged into the center of a rafter</title>
+<rect width="720" height="400" fill="#fff"/>
+<text x="20" y="26" font-size="14" font-weight="700" fill="#1d3557">Section across the rafters (looking up the roof) · thicknesses exaggerated</text>
+<rect x="283" y="212" width="34" height="140" fill="#f3eee2" stroke="#8a6a44" stroke-width="2"/>
+<path d="M288 232 q12 6 24 0" fill="none" stroke="#c9b48f" stroke-width="1"/>
+<path d="M288 264 q12 6 24 0" fill="none" stroke="#c9b48f" stroke-width="1"/>
+<path d="M288 296 q12 6 24 0" fill="none" stroke="#c9b48f" stroke-width="1"/>
+<path d="M288 328 q12 6 24 0" fill="none" stroke="#c9b48f" stroke-width="1"/>
+<rect x="503" y="212" width="34" height="140" fill="#f3eee2" stroke="#8a6a44" stroke-width="2"/>
+<path d="M508 232 q12 6 24 0" fill="none" stroke="#c9b48f" stroke-width="1"/>
+<path d="M508 264 q12 6 24 0" fill="none" stroke="#c9b48f" stroke-width="1"/>
+<path d="M508 296 q12 6 24 0" fill="none" stroke="#c9b48f" stroke-width="1"/>
+<path d="M508 328 q12 6 24 0" fill="none" stroke="#c9b48f" stroke-width="1"/>
+<rect x="220" y="196" width="490" height="16" fill="#e9dcc0" stroke="#8a6a44" stroke-width="1.5"/>
+<rect x="220" y="193" width="490" height="3" fill="#5b616b"/>
+<rect x="220" y="173" width="490" height="20" fill="#6b6f76" stroke="#1f2328" stroke-width="1"/>
+<line x1="220" y1="183" x2="280" y2="183" stroke="#1f2328" stroke-width="0.8"/>
+<line x1="280" y1="183" x2="340" y2="183" stroke="#1f2328" stroke-width="0.8"/>
+<line x1="340" y1="183" x2="400" y2="183" stroke="#1f2328" stroke-width="0.8"/>
+<line x1="400" y1="183" x2="460" y2="183" stroke="#1f2328" stroke-width="0.8"/>
+<line x1="460" y1="183" x2="520" y2="183" stroke="#1f2328" stroke-width="0.8"/>
+<line x1="520" y1="183" x2="580" y2="183" stroke="#1f2328" stroke-width="0.8"/>
+<line x1="580" y1="183" x2="640" y2="183" stroke="#1f2328" stroke-width="0.8"/>
+<line x1="640" y1="183" x2="700" y2="183" stroke="#1f2328" stroke-width="0.8"/>
+<rect x="230" y="169" width="140" height="4" fill="#c0c4ca" stroke="#5b616b"/>
+<path d="M270 169 h60 v-10 h-14 v-80 h-12 v70 h-34 z" fill="#c0c4ca" stroke="#1f2328" stroke-width="1.5"/>
+<rect x="298" y="77" width="60" height="40" rx="3" fill="#e6ecf5" stroke="#1d3557" stroke-width="2"/>
+<rect x="291" y="147" width="18" height="8" fill="#5b616b"/>
+<rect x="296" y="155" width="8" height="139" fill="#9aa0a8" stroke="#1f2328" stroke-width="1"/>
+<line x1="294" y1="190" x2="306" y2="194" stroke="#1f2328" stroke-width="1"/>
+<line x1="294" y1="197" x2="306" y2="201" stroke="#1f2328" stroke-width="1"/>
+<line x1="294" y1="204" x2="306" y2="208" stroke="#1f2328" stroke-width="1"/>
+<line x1="294" y1="211" x2="306" y2="215" stroke="#1f2328" stroke-width="1"/>
+<line x1="294" y1="218" x2="306" y2="222" stroke="#1f2328" stroke-width="1"/>
+<line x1="294" y1="225" x2="306" y2="229" stroke="#1f2328" stroke-width="1"/>
+<line x1="294" y1="232" x2="306" y2="236" stroke="#1f2328" stroke-width="1"/>
+<line x1="294" y1="239" x2="306" y2="243" stroke="#1f2328" stroke-width="1"/>
+<line x1="294" y1="246" x2="306" y2="250" stroke="#1f2328" stroke-width="1"/>
+<line x1="294" y1="253" x2="306" y2="257" stroke="#1f2328" stroke-width="1"/>
+<line x1="294" y1="260" x2="306" y2="264" stroke="#1f2328" stroke-width="1"/>
+<line x1="294" y1="267" x2="306" y2="271" stroke="#1f2328" stroke-width="1"/>
+<line x1="294" y1="274" x2="306" y2="278" stroke="#1f2328" stroke-width="1"/>
+<line x1="294" y1="281" x2="306" y2="285" stroke="#1f2328" stroke-width="1"/>
+<path d="M296 294 L300 304 L304 294 z" fill="#9aa0a8" stroke="#1f2328"/>
+<defs><marker id="dm" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#9a6400"/></marker></defs>
+<line x1="330" y1="212" x2="330" y2="294" stroke="#9a6400" stroke-width="1.5" marker-start="url(#dm)" marker-end="url(#dm)"/>
+<text x="338" y="247.0" font-size="12" font-weight="700" fill="#9a6400">thread embedment</text>
+<text x="338" y="262.0" font-size="11.5" fill="#9a6400">in solid rafter (often</text>
+<text x="338" y="276.0" font-size="11.5" fill="#9a6400">≥ 2½ in; per manual)</text>
+<rect x="616" y="155" width="8" height="70" fill="#9aa0a8" stroke="#1f2328"/>
+<rect x="611" y="147" width="18" height="8" fill="#5b616b"/>
+<path d="M600 175 l40 40 M640 175 l-40 40" stroke="#b42318" stroke-width="4" stroke-linecap="round"/>
+<text x="560" y="251" font-size="12" font-weight="700" fill="#b42318">Missed rafter:</text>
+<text x="560" y="266" font-size="11.5" fill="#b42318">only the thin deck holds it;</text>
+<text x="560" y="280" font-size="11.5" fill="#b42318">re-locate and seal the hole</text>
+<line x1="300" y1="366" x2="520" y2="366" stroke="#1f2328" stroke-width="1" marker-start="url(#dm)" marker-end="url(#dm)"/>
+<text x="410" y="380" text-anchor="middle" font-size="12" font-weight="700" fill="#1f2328">24 in on center (center to center)</text>
+<line x1="204" y1="181" x2="236" y2="181" stroke="#1f2328" stroke-width="0.8"/>
+<text x="200" y="185" text-anchor="end" font-size="11.5" fill="#1f2328">Shingles (asphalt, 1+ layers)</text>
+<line x1="204" y1="195" x2="236" y2="195" stroke="#1f2328" stroke-width="0.8"/>
+<text x="200" y="199" text-anchor="end" font-size="11.5" fill="#1f2328">Underlayment</text>
+<line x1="204" y1="207" x2="236" y2="207" stroke="#1f2328" stroke-width="0.8"/>
+<text x="200" y="211" text-anchor="end" font-size="11.5" fill="#1f2328">Deck: 7/16-in OSB or plywood</text>
+<rect x="22" y="169" width="0" height="0"/>
+<text x="276" y="312" text-anchor="end" font-size="11.5" font-weight="700" fill="#8a6a44">2×6 rafter</text>
+<text x="276" y="326" text-anchor="end" font-size="11" fill="#5b616b">(1½ × 5½ in actual)</text>
+<text x="220" y="113" text-anchor="end" font-size="12" font-weight="700" fill="#1d3557">Rail</text>
+<line x1="224" y1="109" x2="296" y2="97" stroke="#1d3557" stroke-width="0.8"/>
+<text x="220" y="143" text-anchor="end" font-size="12" font-weight="700" fill="#1f2328">L-foot</text>
+<line x1="224" y1="139" x2="278" y2="147" stroke="#1f2328" stroke-width="0.8"/>
+<text x="400" y="161" font-size="12" font-weight="700" fill="#5b616b">Flashing</text>
+<line x1="396" y1="157" x2="362" y2="169" stroke="#5b616b" stroke-width="0.8"/>
+<text x="380" y="111" font-size="12" font-weight="700" fill="#1f2328">Lag through center of rafter,</text>
+<text x="380" y="126" font-size="11.5" fill="#1f2328">perpendicular to the roof, in a</text>
+<text x="380" y="140" font-size="11.5" fill="#1f2328">pilot hole filled with sealant</text>
+</svg>

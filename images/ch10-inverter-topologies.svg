@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 500" font-family="Inter, system-ui, sans-serif">
+<title>Inverter architectures compared: string inverter, microinverters, and DC optimizers with a string inverter</title>
+<rect width="720" height="500" fill="#ffffff"/>
+<rect x="10" y="20" width="700" height="148" rx="8" fill="#f3eee2" stroke="#e4dccb"/>
+<text x="24" y="42" font-size="13" font-weight="700" fill="#1f2328">1  STRING INVERTER</text>
+<rect x="10" y="180" width="700" height="148" rx="8" fill="#f3eee2" stroke="#e4dccb"/>
+<text x="24" y="202" font-size="13" font-weight="700" fill="#1f2328">2  MICROINVERTERS <tspan font-weight="400" fill="#9a6400">(amber box = micro under each module)</tspan></text>
+<rect x="10" y="340" width="700" height="148" rx="8" fill="#f3eee2" stroke="#e4dccb"/>
+<text x="24" y="362" font-size="13" font-weight="700" fill="#1f2328">3  DC OPTIMIZERS + STRING INVERTER <tspan font-weight="400" fill="#1d3557">(blue box = optimizer on each module)</tspan></text>
+<rect x="30" y="50" width="46" height="34" fill="#1d3557" stroke="#8a9099" stroke-width="2"/><line x1="41.5" y1="50" x2="41.5" y2="84" stroke="#47689a"/><line x1="53.0" y1="50" x2="53.0" y2="84" stroke="#47689a"/><line x1="64.5" y1="50" x2="64.5" y2="84" stroke="#47689a"/><line x1="30" y1="61.3" x2="76" y2="61.3" stroke="#47689a"/><line x1="30" y1="72.7" x2="76" y2="72.7" stroke="#47689a"/>
+<rect x="92" y="50" width="46" height="34" fill="#1d3557" stroke="#8a9099" stroke-width="2"/><line x1="103.5" y1="50" x2="103.5" y2="84" stroke="#47689a"/><line x1="115.0" y1="50" x2="115.0" y2="84" stroke="#47689a"/><line x1="126.5" y1="50" x2="126.5" y2="84" stroke="#47689a"/><line x1="92" y1="61.3" x2="138" y2="61.3" stroke="#47689a"/><line x1="92" y1="72.7" x2="138" y2="72.7" stroke="#47689a"/>
+<rect x="154" y="50" width="46" height="34" fill="#1d3557" stroke="#8a9099" stroke-width="2"/><line x1="165.5" y1="50" x2="165.5" y2="84" stroke="#47689a"/><line x1="177.0" y1="50" x2="177.0" y2="84" stroke="#47689a"/><line x1="188.5" y1="50" x2="188.5" y2="84" stroke="#47689a"/><line x1="154" y1="61.3" x2="200" y2="61.3" stroke="#47689a"/><line x1="154" y1="72.7" x2="200" y2="72.7" stroke="#47689a"/>
+<rect x="216" y="50" width="46" height="34" fill="#1d3557" stroke="#8a9099" stroke-width="2"/><line x1="227.5" y1="50" x2="227.5" y2="84" stroke="#47689a"/><line x1="239.0" y1="50" x2="239.0" y2="84" stroke="#47689a"/><line x1="250.5" y1="50" x2="250.5" y2="84" stroke="#47689a"/><line x1="216" y1="61.3" x2="262" y2="61.3" stroke="#47689a"/><line x1="216" y1="72.7" x2="262" y2="72.7" stroke="#47689a"/>
+<rect x="278" y="50" width="46" height="34" fill="#1d3557" stroke="#8a9099" stroke-width="2"/><line x1="289.5" y1="50" x2="289.5" y2="84" stroke="#47689a"/><line x1="301.0" y1="50" x2="301.0" y2="84" stroke="#47689a"/><line x1="312.5" y1="50" x2="312.5" y2="84" stroke="#47689a"/><line x1="278" y1="61.3" x2="324" y2="61.3" stroke="#47689a"/><line x1="278" y1="72.7" x2="324" y2="72.7" stroke="#47689a"/>
+<rect x="340" y="50" width="46" height="34" fill="#1d3557" stroke="#8a9099" stroke-width="2"/><line x1="351.5" y1="50" x2="351.5" y2="84" stroke="#47689a"/><line x1="363.0" y1="50" x2="363.0" y2="84" stroke="#47689a"/><line x1="374.5" y1="50" x2="374.5" y2="84" stroke="#47689a"/><line x1="340" y1="61.3" x2="386" y2="61.3" stroke="#47689a"/><line x1="340" y1="72.7" x2="386" y2="72.7" stroke="#47689a"/>
+<line x1="76" y1="67" x2="92" y2="67" stroke="#e09a10" stroke-width="2.5"/>
+<line x1="138" y1="67" x2="154" y2="67" stroke="#e09a10" stroke-width="2.5"/>
+<line x1="200" y1="67" x2="216" y2="67" stroke="#e09a10" stroke-width="2.5"/>
+<line x1="262" y1="67" x2="278" y2="67" stroke="#e09a10" stroke-width="2.5"/>
+<line x1="324" y1="67" x2="340" y2="67" stroke="#e09a10" stroke-width="2.5"/>
+<path d="M30 67 H22 V110 H420" fill="none" stroke="#b42318" stroke-width="2.5"/>
+<path d="M386 67 H396 V102 H420" fill="none" stroke="#1f2328" stroke-width="2.5"/>
+<text x="200" y="100" text-anchor="middle" font-size="11" fill="#b42318">high-voltage DC home run (e.g., 300–600 V)</text>
+<rect x="420" y="70" width="90" height="56" rx="5" fill="#e6ecf5" stroke="#1d3557" stroke-width="1.5"/><text x="465.0" y="94.0" text-anchor="middle" font-size="12" font-weight="700" fill="#1d3557">Inverter</text><text x="465.0" y="110.0" text-anchor="middle" font-size="10" fill="#5b616b">MPPT + DC→AC</text>
+<path d="M510 98 H560" stroke="#1f2328" stroke-width="2.5"/><text x="535" y="92" text-anchor="middle" font-size="10" fill="#5b616b">AC</text>
+<rect x="560" y="76" width="60" height="44" rx="5" fill="#ffffff" stroke="#5b616b" stroke-width="1.5"/><text x="590.0" y="102.0" text-anchor="middle" font-size="12" font-weight="700" fill="#1d3557">Panel</text>
+<text x="632" y="78" font-size="10" fill="#1f2328">• lowest $/W</text><text x="632" y="92" font-size="10" fill="#1f2328">• one MPPT</text><text x="632" y="106" font-size="10" fill="#1f2328">  per string</text><text x="632" y="120" font-size="10" fill="#b42318">• needs MLPE</text><text x="632" y="134" font-size="10" fill="#b42318">  for RSD</text>
+<text x="24" y="162" font-size="11" fill="#5b616b">Weakest module limits the string. Inside-array rapid shutdown needs added module-level devices or a listed PVHCS.</text>
+<rect x="30" y="210" width="46" height="34" fill="#1d3557" stroke="#8a9099" stroke-width="2"/><line x1="41.5" y1="210" x2="41.5" y2="244" stroke="#47689a"/><line x1="53.0" y1="210" x2="53.0" y2="244" stroke="#47689a"/><line x1="64.5" y1="210" x2="64.5" y2="244" stroke="#47689a"/><line x1="30" y1="221.3" x2="76" y2="221.3" stroke="#47689a"/><line x1="30" y1="232.7" x2="76" y2="232.7" stroke="#47689a"/>
+<rect x="42" y="248" width="22" height="14" rx="2" fill="#e09a10" stroke="#9a6400"/>
+<rect x="92" y="210" width="46" height="34" fill="#1d3557" stroke="#8a9099" stroke-width="2"/><line x1="103.5" y1="210" x2="103.5" y2="244" stroke="#47689a"/><line x1="115.0" y1="210" x2="115.0" y2="244" stroke="#47689a"/><line x1="126.5" y1="210" x2="126.5" y2="244" stroke="#47689a"/><line x1="92" y1="221.3" x2="138" y2="221.3" stroke="#47689a"/><line x1="92" y1="232.7" x2="138" y2="232.7" stroke="#47689a"/>
+<rect x="104" y="248" width="22" height="14" rx="2" fill="#e09a10" stroke="#9a6400"/>
+<rect x="154" y="210" width="46" height="34" fill="#1d3557" stroke="#8a9099" stroke-width="2"/><line x1="165.5" y1="210" x2="165.5" y2="244" stroke="#47689a"/><line x1="177.0" y1="210" x2="177.0" y2="244" stroke="#47689a"/><line x1="188.5" y1="210" x2="188.5" y2="244" stroke="#47689a"/><line x1="154" y1="221.3" x2="200" y2="221.3" stroke="#47689a"/><line x1="154" y1="232.7" x2="200" y2="232.7" stroke="#47689a"/>
+<rect x="166" y="248" width="22" height="14" rx="2" fill="#e09a10" stroke="#9a6400"/>
+<rect x="216" y="210" width="46" height="34" fill="#1d3557" stroke="#8a9099" stroke-width="2"/><line x1="227.5" y1="210" x2="227.5" y2="244" stroke="#47689a"/><line x1="239.0" y1="210" x2="239.0" y2="244" stroke="#47689a"/><line x1="250.5" y1="210" x2="250.5" y2="244" stroke="#47689a"/><line x1="216" y1="221.3" x2="262" y2="221.3" stroke="#47689a"/><line x1="216" y1="232.7" x2="262" y2="232.7" stroke="#47689a"/>
+<rect x="228" y="248" width="22" height="14" rx="2" fill="#e09a10" stroke="#9a6400"/>
+<rect x="278" y="210" width="46" height="34" fill="#1d3557" stroke="#8a9099" stroke-width="2"/><line x1="289.5" y1="210" x2="289.5" y2="244" stroke="#47689a"/><line x1="301.0" y1="210" x2="301.0" y2="244" stroke="#47689a"/><line x1="312.5" y1="210" x2="312.5" y2="244" stroke="#47689a"/><line x1="278" y1="221.3" x2="324" y2="221.3" stroke="#47689a"/><line x1="278" y1="232.7" x2="324" y2="232.7" stroke="#47689a"/>
+<rect x="290" y="248" width="22" height="14" rx="2" fill="#e09a10" stroke="#9a6400"/>
+<rect x="340" y="210" width="46" height="34" fill="#1d3557" stroke="#8a9099" stroke-width="2"/><line x1="351.5" y1="210" x2="351.5" y2="244" stroke="#47689a"/><line x1="363.0" y1="210" x2="363.0" y2="244" stroke="#47689a"/><line x1="374.5" y1="210" x2="374.5" y2="244" stroke="#47689a"/><line x1="340" y1="221.3" x2="386" y2="221.3" stroke="#47689a"/><line x1="340" y1="232.7" x2="386" y2="232.7" stroke="#47689a"/>
+<rect x="352" y="248" width="22" height="14" rx="2" fill="#e09a10" stroke="#9a6400"/>
+<path d="M53 262 V274 H363 M53 262 V274 M115 262 V274 M177 262 V274 M239 262 V274 M301 262 V274 M363 262 V274" fill="none" stroke="#1f2328" stroke-width="2.5"/>
+<path d="M363 274 H420" stroke="#1f2328" stroke-width="2.5"/>
+<text x="200" y="290" text-anchor="middle" font-size="11" fill="#1f2328">AC trunk cable (240 V) on the roof</text>
+
+<rect x="420" y="250" width="90" height="48" rx="5" fill="#ffffff" stroke="#5b616b" stroke-width="1.5"/><text x="465.0" y="270.0" text-anchor="middle" font-size="12" font-weight="700" fill="#1d3557">AC combiner</text><text x="465.0" y="286.0" text-anchor="middle" font-size="10" fill="#5b616b">/ gateway</text>
+<path d="M510 274 H560" stroke="#1f2328" stroke-width="2.5"/>
+<rect x="560" y="252" width="60" height="44" rx="5" fill="#ffffff" stroke="#5b616b" stroke-width="1.5"/><text x="590.0" y="278.0" text-anchor="middle" font-size="12" font-weight="700" fill="#1d3557">Panel</text>
+<text x="632" y="250" font-size="10" fill="#1f2328">• module MPPT</text><text x="632" y="264" font-size="10" fill="#1f2328">• shade tolerant</text><text x="632" y="278" font-size="10" fill="#1f7a4d">• RSD built in</text><text x="632" y="292" font-size="10" fill="#1f7a4d">  (per listing)</text>
+<text x="24" y="322" font-size="11" fill="#5b616b">Each module converts its own DC to AC. No high-voltage DC strings on the roof. More electronics in the heat.</text>
+<rect x="30" y="370" width="46" height="34" fill="#1d3557" stroke="#8a9099" stroke-width="2"/><line x1="41.5" y1="370" x2="41.5" y2="404" stroke="#47689a"/><line x1="53.0" y1="370" x2="53.0" y2="404" stroke="#47689a"/><line x1="64.5" y1="370" x2="64.5" y2="404" stroke="#47689a"/><line x1="30" y1="381.3" x2="76" y2="381.3" stroke="#47689a"/><line x1="30" y1="392.7" x2="76" y2="392.7" stroke="#47689a"/>
+<rect x="42" y="408" width="22" height="14" rx="2" fill="#e6ecf5" stroke="#1d3557"/>
+<rect x="92" y="370" width="46" height="34" fill="#1d3557" stroke="#8a9099" stroke-width="2"/><line x1="103.5" y1="370" x2="103.5" y2="404" stroke="#47689a"/><line x1="115.0" y1="370" x2="115.0" y2="404" stroke="#47689a"/><line x1="126.5" y1="370" x2="126.5" y2="404" stroke="#47689a"/><line x1="92" y1="381.3" x2="138" y2="381.3" stroke="#47689a"/><line x1="92" y1="392.7" x2="138" y2="392.7" stroke="#47689a"/>
+<rect x="104" y="408" width="22" height="14" rx="2" fill="#e6ecf5" stroke="#1d3557"/>
+<rect x="154" y="370" width="46" height="34" fill="#1d3557" stroke="#8a9099" stroke-width="2"/><line x1="165.5" y1="370" x2="165.5" y2="404" stroke="#47689a"/><line x1="177.0" y1="370" x2="177.0" y2="404" stroke="#47689a"/><line x1="188.5" y1="370" x2="188.5" y2="404" stroke="#47689a"/><line x1="154" y1="381.3" x2="200" y2="381.3" stroke="#47689a"/><line x1="154" y1="392.7" x2="200" y2="392.7" stroke="#47689a"/>
+<rect x="166" y="408" width="22" height="14" rx="2" fill="#e6ecf5" stroke="#1d3557"/>
+<rect x="216" y="370" width="46" height="34" fill="#1d3557" stroke="#8a9099" stroke-width="2"/><line x1="227.5" y1="370" x2="227.5" y2="404" stroke="#47689a"/><line x1="239.0" y1="370" x2="239.0" y2="404" stroke="#47689a"/><line x1="250.5" y1="370" x2="250.5" y2="404" stroke="#47689a"/><line x1="216" y1="381.3" x2="262" y2="381.3" stroke="#47689a"/><line x1="216" y1="392.7" x2="262" y2="392.7" stroke="#47689a"/>
+<rect x="228" y="408" width="22" height="14" rx="2" fill="#e6ecf5" stroke="#1d3557"/>
+<rect x="278" y="370" width="46" height="34" fill="#1d3557" stroke="#8a9099" stroke-width="2"/><line x1="289.5" y1="370" x2="289.5" y2="404" stroke="#47689a"/><line x1="301.0" y1="370" x2="301.0" y2="404" stroke="#47689a"/><line x1="312.5" y1="370" x2="312.5" y2="404" stroke="#47689a"/><line x1="278" y1="381.3" x2="324" y2="381.3" stroke="#47689a"/><line x1="278" y1="392.7" x2="324" y2="392.7" stroke="#47689a"/>
+<rect x="290" y="408" width="22" height="14" rx="2" fill="#e6ecf5" stroke="#1d3557"/>
+<rect x="340" y="370" width="46" height="34" fill="#1d3557" stroke="#8a9099" stroke-width="2"/><line x1="351.5" y1="370" x2="351.5" y2="404" stroke="#47689a"/><line x1="363.0" y1="370" x2="363.0" y2="404" stroke="#47689a"/><line x1="374.5" y1="370" x2="374.5" y2="404" stroke="#47689a"/><line x1="340" y1="381.3" x2="386" y2="381.3" stroke="#47689a"/><line x1="340" y1="392.7" x2="386" y2="392.7" stroke="#47689a"/>
+<rect x="352" y="408" width="22" height="14" rx="2" fill="#e6ecf5" stroke="#1d3557"/>
+<line x1="64" y1="415" x2="104" y2="415" stroke="#e09a10" stroke-width="2.5"/>
+<line x1="126" y1="415" x2="166" y2="415" stroke="#e09a10" stroke-width="2.5"/>
+<line x1="188" y1="415" x2="228" y2="415" stroke="#e09a10" stroke-width="2.5"/>
+<line x1="250" y1="415" x2="290" y2="415" stroke="#e09a10" stroke-width="2.5"/>
+<line x1="312" y1="415" x2="352" y2="415" stroke="#e09a10" stroke-width="2.5"/>
+<path d="M42 415 H22 V440 H420" fill="none" stroke="#b42318" stroke-width="2.5"/>
+<path d="M374 415 H396 V434 H420" fill="none" stroke="#1f2328" stroke-width="2.5"/>
+<text x="200" y="454" text-anchor="middle" font-size="11" fill="#b42318">DC string; voltage regulated by the inverter</text>
+
+<rect x="420" y="406" width="90" height="48" rx="5" fill="#e6ecf5" stroke="#1d3557" stroke-width="1.5"/><text x="465.0" y="426.0" text-anchor="middle" font-size="12" font-weight="700" fill="#1d3557">Inverter</text><text x="465.0" y="442.0" text-anchor="middle" font-size="10" fill="#5b616b">DC→AC only</text>
+<path d="M510 430 H560" stroke="#1f2328" stroke-width="2.5"/>
+<rect x="560" y="408" width="60" height="44" rx="5" fill="#ffffff" stroke="#5b616b" stroke-width="1.5"/><text x="590.0" y="434.0" text-anchor="middle" font-size="12" font-weight="700" fill="#1d3557">Panel</text>
+<text x="632" y="410" font-size="10" fill="#1f2328">• module MPPT</text><text x="632" y="424" font-size="10" fill="#1f2328">• module data</text><text x="632" y="438" font-size="10" fill="#1f7a4d">• RSD: about 1 V</text><text x="632" y="452" font-size="10" fill="#1f7a4d">  per module off</text>
+<text x="24" y="482" font-size="11" fill="#5b616b">Optimizers do MPPT per module; one inverter converts to AC. Optimizers drop to a safe voltage without a keep-alive signal.</text>
+</svg>

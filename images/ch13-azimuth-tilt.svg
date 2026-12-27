@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 400" font-family="Inter, system-ui, sans-serif">
+<title>Azimuth compass and roof tilt angle with pitch conversion table</title>
+<rect width="720" height="400" fill="#fff"/>
+<text x="190" y="28" text-anchor="middle" font-size="14" font-weight="700" fill="#1d3557">Azimuth: which way the roof faces</text>
+<path d="M190 205 L278.4 293.4 A125 125 0 0 1 101.6 293.4 Z" fill="#fdf0d2" stroke="#e09a10" stroke-width="1.5"/>
+<circle cx="190" cy="205" r="125" fill="none" stroke="#1d3557" stroke-width="2"/>
+<line x1="190.0" y1="80.0" x2="190.0" y2="92.0" stroke="#1d3557" stroke-width="2"/>
+<line x1="222.4" y1="84.3" x2="220.8" y2="90.1" stroke="#1d3557" stroke-width="1"/>
+<line x1="252.5" y1="96.7" x2="249.5" y2="101.9" stroke="#1d3557" stroke-width="1"/>
+<line x1="278.4" y1="116.6" x2="269.9" y2="125.1" stroke="#1d3557" stroke-width="1"/>
+<line x1="298.3" y1="142.5" x2="293.1" y2="145.5" stroke="#1d3557" stroke-width="1"/>
+<line x1="310.7" y1="172.6" x2="304.9" y2="174.2" stroke="#1d3557" stroke-width="1"/>
+<line x1="315.0" y1="205.0" x2="303.0" y2="205.0" stroke="#1d3557" stroke-width="2"/>
+<line x1="310.7" y1="237.4" x2="304.9" y2="235.8" stroke="#1d3557" stroke-width="1"/>
+<line x1="298.3" y1="267.5" x2="293.1" y2="264.5" stroke="#1d3557" stroke-width="1"/>
+<line x1="278.4" y1="293.4" x2="269.9" y2="284.9" stroke="#1d3557" stroke-width="1"/>
+<line x1="252.5" y1="313.3" x2="249.5" y2="308.1" stroke="#1d3557" stroke-width="1"/>
+<line x1="222.4" y1="325.7" x2="220.8" y2="319.9" stroke="#1d3557" stroke-width="1"/>
+<line x1="190.0" y1="330.0" x2="190.0" y2="318.0" stroke="#1d3557" stroke-width="2"/>
+<line x1="157.6" y1="325.7" x2="159.2" y2="319.9" stroke="#1d3557" stroke-width="1"/>
+<line x1="127.5" y1="313.3" x2="130.5" y2="308.1" stroke="#1d3557" stroke-width="1"/>
+<line x1="101.6" y1="293.4" x2="110.1" y2="284.9" stroke="#1d3557" stroke-width="1"/>
+<line x1="81.7" y1="267.5" x2="86.9" y2="264.5" stroke="#1d3557" stroke-width="1"/>
+<line x1="69.3" y1="237.4" x2="75.1" y2="235.8" stroke="#1d3557" stroke-width="1"/>
+<line x1="65.0" y1="205.0" x2="77.0" y2="205.0" stroke="#1d3557" stroke-width="2"/>
+<line x1="69.3" y1="172.6" x2="75.1" y2="174.2" stroke="#1d3557" stroke-width="1"/>
+<line x1="81.7" y1="142.5" x2="86.9" y2="145.5" stroke="#1d3557" stroke-width="1"/>
+<line x1="101.6" y1="116.6" x2="110.1" y2="125.1" stroke="#1d3557" stroke-width="1"/>
+<line x1="127.5" y1="96.7" x2="130.5" y2="101.9" stroke="#1d3557" stroke-width="1"/>
+<line x1="157.6" y1="84.3" x2="159.2" y2="90.1" stroke="#1d3557" stroke-width="1"/>
+<text x="190.0" y="64.0" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2328">N 0° / 360°</text>
+<text x="331.0" y="209.0" text-anchor="start" font-size="13" font-weight="700" fill="#1f2328">E 90°</text>
+<text x="190.0" y="356.0" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2328">S 180°</text>
+<text x="49.0" y="209.0" text-anchor="end" font-size="13" font-weight="700" fill="#1f2328">W 270°</text>
+<text x="257.2" y="141.8" text-anchor="middle" font-size="11" fill="#5b616b">NE 45°</text>
+<text x="257.2" y="276.2" text-anchor="middle" font-size="11" fill="#5b616b">SE 135°</text>
+<text x="122.8" y="276.2" text-anchor="middle" font-size="11" fill="#5b616b">SW 225°</text>
+<text x="122.8" y="141.8" text-anchor="middle" font-size="11" fill="#5b616b">NW 315°</text>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#5b616b"/></marker><marker id="aa" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#b42318"/></marker></defs>
+<path d="M211.6 51.5 A155 155 0 0 1 324.2 127.5" fill="none" stroke="#5b616b" stroke-width="1.5" marker-end="url(#ah)"/>
+<text x="284.5" y="64.9" font-size="11" fill="#5b616b">measured clockwise</text>
+<line x1="190" y1="205" x2="150.0" y2="314.9" stroke="#b42318" stroke-width="3" marker-end="url(#aa)"/>
+<circle cx="190" cy="205" r="5" fill="#1d3557"/>
+<text x="168" y="231" text-anchor="end" font-size="11.5" font-weight="700" fill="#b42318">example roof: 200°</text>
+<text x="168" y="245" text-anchor="end" font-size="11" fill="#b42318">(south-southwest)</text>
+<text x="198" y="285" font-size="11.5" font-weight="700" fill="#9a6400">best range</text>
+<text x="198" y="299" font-size="10.5" fill="#9a6400">~135°–225°</text>
+<text x="190" y="175" text-anchor="middle" font-size="11" fill="#5b616b">North of the equator, face south-ish</text>
+<text x="190" y="388" text-anchor="middle" font-size="11" fill="#5b616b">Use TRUE north, not magnetic north.</text>
+<line x1="380" y1="20" x2="380" y2="380" stroke="#e4dccb"/>
+<text x="550" y="28" text-anchor="middle" font-size="14" font-weight="700" fill="#1d3557">Tilt: the angle from horizontal</text>
+<path d="M420 230 L660 230 L660 110 Z" fill="#f3eee2" stroke="#5b616b" stroke-width="1" stroke-dasharray="4 3"/>
+<line x1="420" y1="230" x2="660" y2="110" stroke="#1d3557" stroke-width="5" stroke-linecap="round"/>
+<rect x="0" y="-12" width="60" height="9" fill="#1d3557" stroke="#47689a" transform="translate(446.8 216.6) rotate(-26.57)"/>
+<rect x="0" y="-12" width="60" height="9" fill="#1d3557" stroke="#47689a" transform="translate(505.9 187.1) rotate(-26.57)"/>
+<rect x="0" y="-12" width="60" height="9" fill="#1d3557" stroke="#47689a" transform="translate(564.9 157.6) rotate(-26.57)"/>
+<path d="M490 230 A70 70 0 0 0 482.6 198.7" fill="none" stroke="#e09a10" stroke-width="2.5"/>
+<text x="498" y="218" font-size="13" font-weight="700" fill="#9a6400">tilt 26.6°</text>
+<text x="540" y="248" text-anchor="middle" font-size="12" fill="#1f2328">run 12 in</text>
+<text x="668" y="174" font-size="12" fill="#1f2328">rise 6 in</text>
+<text x="480" y="126" font-size="12" font-weight="700" fill="#1d3557">6/12 roof pitch</text>
+<text x="420" y="272" font-size="12" fill="#1f2328">tilt = arctan(rise ÷ run) = arctan(6 ÷ 12) = 26.6°</text>
+<rect x="400" y="274" width="300" height="22" fill="#e6ecf5"/>
+<text x="410" y="290" font-size="12" font-weight="700" fill="#1d3557">Pitch</text>
+<text x="469" y="290" text-anchor="middle" font-size="12" font-weight="700" fill="#1d3557">3/12</text>
+<text x="469" y="314" text-anchor="middle" font-size="12" fill="#1f2328">14.0°</text>
+<text x="510" y="290" text-anchor="middle" font-size="12" font-weight="700" fill="#1d3557">4/12</text>
+<text x="510" y="314" text-anchor="middle" font-size="12" fill="#1f2328">18.4°</text>
+<text x="551" y="290" text-anchor="middle" font-size="12" font-weight="700" fill="#1d3557">6/12</text>
+<text x="551" y="314" text-anchor="middle" font-size="12" fill="#1f2328">26.6°</text>
+<text x="592" y="290" text-anchor="middle" font-size="12" font-weight="700" fill="#1d3557">8/12</text>
+<text x="592" y="314" text-anchor="middle" font-size="12" fill="#1f2328">33.7°</text>
+<text x="633" y="290" text-anchor="middle" font-size="12" font-weight="700" fill="#1d3557">10/12</text>
+<text x="633" y="314" text-anchor="middle" font-size="12" fill="#1f2328">39.8°</text>
+<text x="674" y="290" text-anchor="middle" font-size="12" font-weight="700" fill="#1d3557">12/12</text>
+<text x="674" y="314" text-anchor="middle" font-size="12" fill="#1f2328">45.0°</text>
+<text x="410" y="314" font-size="12" font-weight="700" fill="#1d3557">Tilt</text>
+<line x1="400" y1="322" x2="700" y2="322" stroke="#e4dccb"/>
+<text x="550" y="346" text-anchor="middle" font-size="11" fill="#5b616b">Flat roof = 0°. Flush-mounted arrays take the roof's tilt.</text>
+</svg>

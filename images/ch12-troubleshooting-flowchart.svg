@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 740 560" font-family="Inter, system-ui, sans-serif">
+<title>Field troubleshooting flowchart with seven steps from gathering information to verifying and documenting</title>
+<rect width="740" height="560" fill="#ffffff"/>
+<defs><marker id="m" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#5b616b"/></marker><marker id="r" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#b42318"/></marker></defs>
+<rect x="110" y="14" width="480" height="58" rx="10" fill="#e6ecf5" stroke="#1d3557" stroke-width="1.5"/>
+<circle cx="140" cy="43.0" r="15" fill="#1d3557"/><text x="140" y="48.0" text-anchor="middle" font-size="14" font-weight="700" fill="#ffffff">1</text>
+<text x="168" y="38" font-size="14" font-weight="700" fill="#1f2328">Observe &amp; gather info</text>
+<text x="168" y="57" font-size="11.5" fill="#5b616b">Customer interview · when did it start? · weather · recent work</text>
+<line x1="350.0" y1="72" x2="350.0" y2="90" stroke="#5b616b" stroke-width="2" marker-end="url(#m)"/>
+<rect x="110" y="92" width="480" height="58" rx="10" fill="#e6ecf5" stroke="#1d3557" stroke-width="1.5"/>
+<circle cx="140" cy="121.0" r="15" fill="#1d3557"/><text x="140" y="126.0" text-anchor="middle" font-size="14" font-weight="700" fill="#ffffff">2</text>
+<text x="168" y="116" font-size="14" font-weight="700" fill="#1f2328">Check monitoring &amp; error codes</text>
+<text x="168" y="135" font-size="11.5" fill="#5b616b">Inverter display / app · curve shape · per-string or per-module data</text>
+<line x1="350.0" y1="150" x2="350.0" y2="168" stroke="#5b616b" stroke-width="2" marker-end="url(#m)"/>
+<rect x="110" y="170" width="480" height="58" rx="10" fill="#fbe9e7" stroke="#b42318" stroke-width="1.5"/>
+<circle cx="140" cy="199.0" r="15" fill="#b42318"/><text x="140" y="204.0" text-anchor="middle" font-size="14" font-weight="700" fill="#ffffff">3</text>
+<text x="168" y="194" font-size="14" font-weight="700" fill="#1f2328">Make it safe &amp; isolate</text>
+<text x="168" y="213" font-size="11.5" fill="#5b616b">Shutdown sequence · lockout/tagout · verify with a tested meter · PPE</text>
+<line x1="350.0" y1="228" x2="350.0" y2="246" stroke="#5b616b" stroke-width="2" marker-end="url(#m)"/>
+<rect x="110" y="248" width="480" height="58" rx="10" fill="#fdf0d2" stroke="#9a6400" stroke-width="1.5"/>
+<circle cx="140" cy="277.0" r="15" fill="#9a6400"/><text x="140" y="282.0" text-anchor="middle" font-size="14" font-weight="700" fill="#ffffff">4</text>
+<text x="168" y="272" font-size="14" font-weight="700" fill="#1f2328">Measure</text>
+<text x="168" y="291" font-size="11.5" fill="#5b616b">Voc &amp; polarity · Isc · AC voltage · insulation resistance</text>
+<line x1="350.0" y1="306" x2="350.0" y2="324" stroke="#5b616b" stroke-width="2" marker-end="url(#m)"/>
+<rect x="110" y="326" width="480" height="58" rx="10" fill="#fdf0d2" stroke="#9a6400" stroke-width="1.5"/>
+<circle cx="140" cy="355.0" r="15" fill="#9a6400"/><text x="140" y="360.0" text-anchor="middle" font-size="14" font-weight="700" fill="#ffffff">5</text>
+<text x="168" y="350" font-size="14" font-weight="700" fill="#1f2328">Compare to expected</text>
+<text x="168" y="369" font-size="11.5" fill="#5b616b">Temp-corrected Voc · irradiance-scaled Isc · string vs. string</text>
+<line x1="350.0" y1="384" x2="350.0" y2="402" stroke="#5b616b" stroke-width="2" marker-end="url(#m)"/>
+<rect x="110" y="404" width="480" height="58" rx="10" fill="#e5f4ec" stroke="#1f7a4d" stroke-width="1.5"/>
+<circle cx="140" cy="433.0" r="15" fill="#1f7a4d"/><text x="140" y="438.0" text-anchor="middle" font-size="14" font-weight="700" fill="#ffffff">6</text>
+<text x="168" y="428" font-size="14" font-weight="700" fill="#1f2328">Fix the root cause</text>
+<text x="168" y="447" font-size="11.5" fill="#5b616b">Repair / replace / re-terminate / correct settings · ask why it failed</text>
+<line x1="350.0" y1="462" x2="350.0" y2="480" stroke="#5b616b" stroke-width="2" marker-end="url(#m)"/>
+<rect x="110" y="482" width="480" height="58" rx="10" fill="#e5f4ec" stroke="#1f7a4d" stroke-width="1.5"/>
+<circle cx="140" cy="511.0" r="15" fill="#1f7a4d"/><text x="140" y="516.0" text-anchor="middle" font-size="14" font-weight="700" fill="#ffffff">7</text>
+<text x="168" y="506" font-size="14" font-weight="700" fill="#1f2328">Verify &amp; document</text>
+<text x="168" y="525" font-size="11.5" fill="#5b616b">Restart · confirm production · photos &amp; readings · check monitoring next day</text>
+<path d="M590 355.0 H630 V277.0 H594" fill="none" stroke="#b42318" stroke-width="2" marker-end="url(#r)"/>
+<text x="636" y="308.0" font-size="11" font-weight="700" fill="#b42318">No match?</text>
+<text x="636" y="322.0" font-size="11" fill="#b42318">narrow down:</text>
+<text x="636" y="336.0" font-size="11" fill="#b42318">string → module</text>
+<text x="636" y="350.0" font-size="11" fill="#b42318">→ connector</text>
+<text x="20" y="54" font-size="11" font-weight="700" fill="#1d3557">from the</text><text x="20" y="68" font-size="11" font-weight="700" fill="#1d3557">truck</text>
+<text x="20" y="196" font-size="11" font-weight="700" fill="#b42318">safety</text><text x="20" y="210" font-size="11" font-weight="700" fill="#b42318">first</text>
+<text x="20" y="296" font-size="11" font-weight="700" fill="#9a6400">numbers</text><text x="20" y="310" font-size="11" font-weight="700" fill="#9a6400">vs. math</text>
+</svg>

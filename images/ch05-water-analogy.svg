@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 380" font-family="Inter, system-ui, sans-serif">
+  <title>Water-pipe analogy for voltage, current and resistance</title>
+  <defs>
+    <marker id="wa-ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#1d3557"/></marker>
+    <marker id="wa-am" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#e09a10"/></marker>
+  </defs>
+  <rect width="720" height="380" fill="#fff"/>
+  <text x="180" y="28" text-anchor="middle" font-size="14" font-weight="700" fill="#1d3557">WATER SYSTEM</text>
+  <text x="540" y="28" text-anchor="middle" font-size="14" font-weight="700" fill="#1d3557">ELECTRIC CIRCUIT</text>
+  <line x1="360" y1="20" x2="360" y2="300" stroke="#e4dccb" stroke-width="1.5" stroke-dasharray="4 4"/>
+
+  <!-- water side -->
+  <rect x="40" y="60" width="90" height="150" rx="4" fill="#e6ecf5" stroke="#1d3557" stroke-width="2"/>
+  <rect x="42" y="90" width="86" height="118" fill="#9fb6d6"/>
+  <text x="85" y="140" text-anchor="middle" font-size="12" font-weight="700" fill="#1d3557">Tank</text>
+  <text x="85" y="156" text-anchor="middle" font-size="11" fill="#1d3557">(pump keeps</text>
+  <text x="85" y="170" text-anchor="middle" font-size="11" fill="#1d3557">it full)</text>
+  <line x1="145" y1="90" x2="145" y2="208" stroke="#e09a10" stroke-width="2" marker-start="url(#wa-am)" marker-end="url(#wa-am)"/>
+  <text x="152" y="150" font-size="11" font-weight="700" fill="#9a6400">height =</text>
+  <text x="152" y="164" font-size="11" font-weight="700" fill="#9a6400">pressure</text>
+  <!-- pipe -->
+  <path d="M130 196 H330 V250 H85 V210" fill="none" stroke="#1d3557" stroke-width="14" stroke-linejoin="round"/>
+  <path d="M130 196 H330 V250 H85 V210" fill="none" stroke="#9fb6d6" stroke-width="9" stroke-linejoin="round"/>
+  <!-- narrow section -->
+  <rect x="215" y="189" width="60" height="14" fill="#fff"/>
+  <rect x="215" y="193" width="60" height="6" fill="#9fb6d6" stroke="#1d3557" stroke-width="1.5"/>
+  <text x="245" y="180" text-anchor="middle" font-size="11" font-weight="700" fill="#1f2328">narrow pipe</text>
+  <text x="245" y="225" text-anchor="middle" font-size="11" fill="#5b616b">restricts flow</text>
+  <!-- flow arrows -->
+  <line x1="300" y1="272" x2="200" y2="272" stroke="#1d3557" stroke-width="2" marker-end="url(#wa-ar)"/>
+  <text x="250" y="290" text-anchor="middle" font-size="11" fill="#1d3557">flow (gallons per minute)</text>
+
+  <!-- electric side -->
+  <g stroke-linecap="round">
+    <path d="M450 110 H660 V150" fill="none" stroke="#b42318" stroke-width="3"/>
+    <path d="M660 210 V250 H450 V190" fill="none" stroke="#1f2328" stroke-width="3"/>
+  </g>
+  <!-- source -->
+  <rect x="420" y="130" width="60" height="60" rx="6" fill="#fdf0d2" stroke="#9a6400" stroke-width="2"/>
+  <text x="450" y="157" text-anchor="middle" font-size="13" font-weight="700" fill="#b42318">+</text>
+  <text x="450" y="178" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2328">−</text>
+  <text x="408" y="150" text-anchor="end" font-size="11" font-weight="700" fill="#9a6400">Source</text>
+  <text x="408" y="164" text-anchor="end" font-size="11" fill="#9a6400">(battery,</text>
+  <text x="408" y="178" text-anchor="end" font-size="11" fill="#9a6400">PV module)</text>
+  <path d="M450 110 V130" stroke="#b42318" stroke-width="3"/>
+  <!-- resistor zigzag on right -->
+  <rect x="648" y="150" width="24" height="60" fill="#fff"/>
+  <path d="M660 150 l10 6 l-20 8 l20 8 l-20 8 l20 8 l-20 8 l10 4" fill="none" stroke="#1f2328" stroke-width="2.5"/>
+  <text x="680" y="176" font-size="11" font-weight="700" fill="#1f2328">Load</text>
+  <text x="680" y="190" font-size="11" fill="#5b616b">(R)</text>
+  <line x1="520" y1="96" x2="600" y2="96" stroke="#1d3557" stroke-width="2" marker-end="url(#wa-ar)"/>
+  <text x="560" y="88" text-anchor="middle" font-size="11" fill="#1d3557">current flows out of +, back into −</text>
+  <text x="560" y="272" text-anchor="middle" font-size="11" fill="#5b616b">conductors (copper wire)</text>
+
+  <!-- legend table -->
+  <g font-size="12">
+    <rect x="30" y="308" width="660" height="62" rx="8" fill="#f3eee2"/>
+    <text x="50" y="330" font-weight="700" fill="#9a6400">Pressure → Voltage (V)</text>
+    <text x="50" y="352" fill="#1f2328">the "push", in volts</text>
+    <text x="270" y="330" font-weight="700" fill="#1d3557">Flow → Current (I)</text>
+    <text x="270" y="352" fill="#1f2328">charge per second, in amps</text>
+    <text x="490" y="330" font-weight="700" fill="#1f2328">Narrow pipe → Resistance (R)</text>
+    <text x="490" y="352" fill="#1f2328">opposition to flow, in ohms (Ω)</text>
+  </g>
+</svg>

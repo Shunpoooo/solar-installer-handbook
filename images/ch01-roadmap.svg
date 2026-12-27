@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 300" font-family="Inter, system-ui, sans-serif">
+  <title>Five-step roadmap from beginner to professional solar installer</title>
+  <rect width="720" height="300" fill="#ffffff"/>
+  <path d="M40,150 C120,150 120,80 200,80 S300,220 380,220 S480,80 560,80 S640,150 690,150" fill="none" stroke="#e4dccb" stroke-width="14" stroke-linecap="round"/>
+  <path d="M40,150 C120,150 120,80 200,80 S300,220 380,220 S480,80 560,80 S640,150 690,150" fill="none" stroke="#e09a10" stroke-width="3" stroke-dasharray="8 6"/>
+  <!-- step circles -->
+  <g font-weight="700" text-anchor="middle">
+    <circle cx="60" cy="150" r="24" fill="#1d3557"/><text x="60" y="157" font-size="18" fill="#fff">1</text>
+    <circle cx="200" cy="80" r="24" fill="#1d3557"/><text x="200" y="87" font-size="18" fill="#fff">2</text>
+    <circle cx="380" cy="220" r="24" fill="#1d3557"/><text x="380" y="227" font-size="18" fill="#fff">3</text>
+    <circle cx="560" cy="80" r="24" fill="#1d3557"/><text x="560" y="87" font-size="18" fill="#fff">4</text>
+    <circle cx="680" cy="150" r="24" fill="#e09a10"/><text x="680" y="157" font-size="18" fill="#fff">5</text>
+  </g>
+  <g font-size="13">
+    <text x="60" y="198" font-weight="700" fill="#1d3557" text-anchor="middle">OSHA 10 / 30</text>
+    <text x="60" y="215" font-size="11" fill="#5b616b" text-anchor="middle">Safety card</text>
+    <text x="60" y="230" font-size="11" fill="#5b616b" text-anchor="middle">before day one</text>
+
+    <text x="200" y="36" font-weight="700" fill="#1d3557" text-anchor="middle">Entry PV training</text>
+    <text x="200" y="53" font-size="11" fill="#5b616b" text-anchor="middle">e.g. SEI PV101, college, nonprofit</text>
+
+    <text x="380" y="266" font-weight="700" fill="#1d3557" text-anchor="middle">NABCEP PV Associate</text>
+    <text x="380" y="283" font-size="11" fill="#5b616b" text-anchor="middle">Education or experience pathway</text>
+
+    <text x="560" y="36" font-weight="700" fill="#1d3557" text-anchor="middle">Field experience + advanced training</text>
+    <text x="560" y="53" font-size="11" fill="#5b616b" text-anchor="middle">Log projects · 58 advanced hours · apprentice hours</text>
+
+    <text x="680" y="198" font-weight="700" fill="#9a6400" text-anchor="end">NABCEP PVIP +</text>
+    <text x="680" y="215" font-weight="700" fill="#9a6400" text-anchor="end">state electrical license</text>
+    <text x="680" y="232" font-size="11" fill="#5b616b" text-anchor="end">Professional</text>
+  </g>
+  <text x="200" y="150" font-size="11" fill="#5b616b" text-anchor="middle">weeks</text>
+  <text x="520" y="200" font-size="11" fill="#5b616b" text-anchor="middle">months → years</text>
+</svg>

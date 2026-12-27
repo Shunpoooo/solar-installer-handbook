@@ -1,0 +1,103 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 637" font-family="Inter, system-ui, sans-serif">
+<title>Annotated datasheet of the fictional Example 400 W module</title>
+<rect width="720" height="637" fill="#ffffff"/>
+<rect x="172" y="20" width="376" height="607" rx="6" fill="#ffffff" stroke="#e4dccb" stroke-width="2"/>
+<rect x="172" y="20" width="376" height="44" rx="6" fill="#1d3557"/>
+<text x="186" y="48" font-size="16" font-weight="700" fill="#ffffff">EXAMPLE 400 W MODULE</text>
+<text x="534" y="48" font-size="11" fill="#e6ecf5" text-anchor="end">fictional</text>
+<text x="186" y="86" font-size="11" font-weight="700" fill="#9a6400" letter-spacing="0.5">ELECTRICAL DATA (STC: 1000 W/m², 25 °C cell, AM1.5)</text>
+<rect x="182" y="94" width="356" height="17" fill="#f3eee2"/>
+<text x="188" y="106.5" font-size="11" fill="#1f2328">Maximum power, Pmax</text>
+<text x="532" y="106.5" font-size="11" font-weight="700" fill="#1f2328" text-anchor="end">400 W</text>
+<text x="188" y="123.5" font-size="11" fill="#1f2328">Power tolerance</text>
+<text x="532" y="123.5" font-size="11" font-weight="700" fill="#1f2328" text-anchor="end">0 / +5 W</text>
+<rect x="182" y="128" width="356" height="17" fill="#f3eee2"/>
+<text x="188" y="140.5" font-size="11" fill="#1f2328">Voltage at Pmax, Vmp</text>
+<text x="532" y="140.5" font-size="11" font-weight="700" fill="#1f2328" text-anchor="end">30.8 V</text>
+<text x="188" y="157.5" font-size="11" fill="#1f2328">Current at Pmax, Imp</text>
+<text x="532" y="157.5" font-size="11" font-weight="700" fill="#1f2328" text-anchor="end">13.0 A</text>
+<rect x="182" y="162" width="356" height="17" fill="#f3eee2"/>
+<text x="188" y="174.5" font-size="11" fill="#1f2328">Open-circuit voltage, Voc</text>
+<text x="532" y="174.5" font-size="11" font-weight="700" fill="#1f2328" text-anchor="end">37.0 V</text>
+<text x="188" y="191.5" font-size="11" fill="#1f2328">Short-circuit current, Isc</text>
+<text x="532" y="191.5" font-size="11" font-weight="700" fill="#1f2328" text-anchor="end">13.8 A</text>
+<rect x="182" y="196" width="356" height="17" fill="#f3eee2"/>
+<text x="188" y="208.5" font-size="11" fill="#1f2328">Module efficiency</text>
+<text x="532" y="208.5" font-size="11" font-weight="700" fill="#1f2328" text-anchor="end">20.5 %</text>
+<text x="186" y="235" font-size="11" font-weight="700" fill="#9a6400" letter-spacing="0.5">ELECTRICAL DATA (NMOT: 800 W/m², 20 °C air, 1 m/s wind)</text>
+<rect x="182" y="243" width="356" height="17" fill="#f3eee2"/>
+<text x="188" y="255.5" font-size="11" fill="#1f2328">Pmax</text>
+<text x="532" y="255.5" font-size="11" font-weight="700" fill="#1f2328" text-anchor="end">301 W</text>
+<text x="188" y="272.5" font-size="11" fill="#1f2328">Vmp / Imp</text>
+<text x="532" y="272.5" font-size="11" font-weight="700" fill="#1f2328" text-anchor="end">29.0 V / 10.4 A</text>
+<rect x="182" y="277" width="356" height="17" fill="#f3eee2"/>
+<text x="188" y="289.5" font-size="11" fill="#1f2328">Voc / Isc</text>
+<text x="532" y="289.5" font-size="11" font-weight="700" fill="#1f2328" text-anchor="end">34.9 V / 11.1 A</text>
+<text x="188" y="306.5" font-size="11" fill="#1f2328">NMOT</text>
+<text x="532" y="306.5" font-size="11" font-weight="700" fill="#1f2328" text-anchor="end">45 ± 2 °C</text>
+<text x="186" y="333" font-size="11" font-weight="700" fill="#9a6400" letter-spacing="0.5">TEMPERATURE CHARACTERISTICS</text>
+<rect x="182" y="341" width="356" height="17" fill="#f3eee2"/>
+<text x="188" y="353.5" font-size="11" fill="#1f2328">Temp. coefficient of Pmax</text>
+<text x="532" y="353.5" font-size="11" font-weight="700" fill="#1f2328" text-anchor="end">−0.34 %/°C</text>
+<text x="188" y="370.5" font-size="11" fill="#1f2328">Temp. coefficient of Voc</text>
+<text x="532" y="370.5" font-size="11" font-weight="700" fill="#1f2328" text-anchor="end">−0.26 %/°C</text>
+<rect x="182" y="375" width="356" height="17" fill="#f3eee2"/>
+<text x="188" y="387.5" font-size="11" fill="#1f2328">Temp. coefficient of Isc</text>
+<text x="532" y="387.5" font-size="11" font-weight="700" fill="#1f2328" text-anchor="end">+0.048 %/°C</text>
+<text x="186" y="414" font-size="11" font-weight="700" fill="#9a6400" letter-spacing="0.5">MAXIMUM RATINGS</text>
+<rect x="182" y="422" width="356" height="17" fill="#f3eee2"/>
+<text x="188" y="434.5" font-size="11" fill="#1f2328">Maximum system voltage</text>
+<text x="532" y="434.5" font-size="11" font-weight="700" fill="#1f2328" text-anchor="end">1000 V DC (UL)</text>
+<text x="188" y="451.5" font-size="11" fill="#1f2328">Maximum series fuse rating</text>
+<text x="532" y="451.5" font-size="11" font-weight="700" fill="#1f2328" text-anchor="end">25 A</text>
+<rect x="182" y="456" width="356" height="17" fill="#f3eee2"/>
+<text x="188" y="468.5" font-size="11" fill="#1f2328">Operating temperature</text>
+<text x="532" y="468.5" font-size="11" font-weight="700" fill="#1f2328" text-anchor="end">−40 to +85 °C</text>
+<text x="186" y="495" font-size="11" font-weight="700" fill="#9a6400" letter-spacing="0.5">MECHANICAL DATA</text>
+<rect x="182" y="503" width="356" height="17" fill="#f3eee2"/>
+<text x="188" y="515.5" font-size="11" fill="#1f2328">Dimensions</text>
+<text x="532" y="515.5" font-size="11" font-weight="700" fill="#1f2328" text-anchor="end">1722 × 1134 × 30 mm</text>
+<text x="188" y="532.5" font-size="11" fill="#1f2328">Weight</text>
+<text x="532" y="532.5" font-size="11" font-weight="700" fill="#1f2328" text-anchor="end">21.5 kg</text>
+<rect x="182" y="537" width="356" height="17" fill="#f3eee2"/>
+<text x="188" y="549.5" font-size="11" fill="#1f2328">Test load front / rear</text>
+<text x="532" y="549.5" font-size="11" font-weight="700" fill="#1f2328" text-anchor="end">5400 Pa / 2400 Pa</text>
+<text x="188" y="566.5" font-size="11" fill="#1f2328">Connector · cable</text>
+<text x="532" y="566.5" font-size="11" font-weight="700" fill="#1f2328" text-anchor="end">MC4-type · 4 mm², 1.2 m</text>
+<text x="186" y="593" font-size="11" font-weight="700" fill="#9a6400">CERTIFICATIONS</text>
+<text x="186" y="611" font-size="11" fill="#1f2328">UL 61730 · IEC 61215 · IEC 61730 · Fire: Type 1</text>
+<path d="M162,76 h-6 v137 h6" fill="none" stroke="#1d3557" stroke-width="2"/>
+<circle cx="140" cy="144.5" r="10" fill="#1d3557"/><text x="140" y="148.5" font-size="11" font-weight="700" fill="#fff" text-anchor="middle">1</text>
+<text x="124" y="127.5" font-size="11" fill="#1f2328" text-anchor="end" font-weight="700">STC ratings</text>
+<text x="124" y="141.5" font-size="11" fill="#1f2328" text-anchor="end">System size (kW);</text>
+<text x="124" y="155.5" font-size="11" fill="#1f2328" text-anchor="end">Voc → cold voltage;</text>
+<text x="124" y="169.5" font-size="11" fill="#1f2328" text-anchor="end">Isc → wire, fuses</text>
+<path d="M558,225 h6 v86 h-6" fill="none" stroke="#1d3557" stroke-width="2"/>
+<circle cx="580" cy="268.0" r="10" fill="#1d3557"/><text x="580" y="272.0" font-size="11" font-weight="700" fill="#fff" text-anchor="middle">2</text>
+<text x="596" y="258.0" font-size="11" fill="#1f2328" font-weight="700">NMOT ratings</text>
+<text x="596" y="272.0" font-size="11" fill="#1f2328">Closer to a real</text>
+<text x="596" y="286.0" font-size="11" fill="#1f2328">sunny day</text>
+<path d="M162,323 h-6 v69 h6" fill="none" stroke="#b42318" stroke-width="2"/>
+<circle cx="140" cy="357.5" r="10" fill="#b42318"/><text x="140" y="361.5" font-size="11" font-weight="700" fill="#fff" text-anchor="middle">3</text>
+<text x="124" y="347.5" font-size="11" fill="#1f2328" text-anchor="end" font-weight="700">Temp. coefficients</text>
+<text x="124" y="361.5" font-size="11" fill="#1f2328" text-anchor="end">Voc rises in cold;</text>
+<text x="124" y="375.5" font-size="11" fill="#1f2328" text-anchor="end">power falls in heat</text>
+<path d="M558,404 h6 v69 h-6" fill="none" stroke="#b42318" stroke-width="2"/>
+<circle cx="580" cy="438.5" r="10" fill="#b42318"/><text x="580" y="442.5" font-size="11" font-weight="700" fill="#fff" text-anchor="middle">4</text>
+<text x="596" y="414.5" font-size="11" fill="#1f2328" font-weight="700">Hard limits</text>
+<text x="596" y="428.5" font-size="11" fill="#1f2328">Cold string Voc</text>
+<text x="596" y="442.5" font-size="11" fill="#1f2328">under the lowest of</text>
+<text x="596" y="456.5" font-size="11" fill="#1f2328">module, inverter,</text>
+<text x="596" y="470.5" font-size="11" fill="#1f2328">code limits</text>
+<path d="M162,485 h-6 v86 h6" fill="none" stroke="#1d3557" stroke-width="2"/>
+<circle cx="140" cy="528.0" r="10" fill="#1d3557"/><text x="140" y="532.0" font-size="11" font-weight="700" fill="#fff" text-anchor="middle">5</text>
+<text x="124" y="511.0" font-size="11" fill="#1f2328" text-anchor="end" font-weight="700">Load ratings</text>
+<text x="124" y="525.0" font-size="11" fill="#1f2328" text-anchor="end">Valid only with</text>
+<text x="124" y="539.0" font-size="11" fill="#1f2328" text-anchor="end">the manual's</text>
+<text x="124" y="553.0" font-size="11" fill="#1f2328" text-anchor="end">clamp zones</text>
+<path d="M558,583 h6 v34 h-6" fill="none" stroke="#1f7a4d" stroke-width="2"/>
+<circle cx="580" cy="600.0" r="10" fill="#1f7a4d"/><text x="580" y="604.0" font-size="11" font-weight="700" fill="#fff" text-anchor="middle">6</text>
+<text x="596" y="590.0" font-size="11" fill="#1f2328" font-weight="700">Listing</text>
+<text x="596" y="604.0" font-size="11" fill="#1f2328">UL 61730 safety</text>
+<text x="596" y="618.0" font-size="11" fill="#1f2328">(NEC 690.4(B))</text>
+</svg>

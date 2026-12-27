@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 340" font-family="Inter, system-ui, sans-serif">
+<title>Cell to module to string to array, with approximate open-circuit voltages</title>
+<defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#e09a10"/></marker></defs>
+<rect width="720" height="340" fill="#ffffff"/>
+<rect x="40" y="110" width="70" height="70" rx="4" fill="#1d3557"/>
+<line x1="51.7" y1="110" x2="51.7" y2="180" stroke="#47689a" stroke-width="0.8"/>
+<line x1="63.3" y1="110" x2="63.3" y2="180" stroke="#47689a" stroke-width="0.8"/>
+<line x1="75.0" y1="110" x2="75.0" y2="180" stroke="#47689a" stroke-width="0.8"/>
+<line x1="86.7" y1="110" x2="86.7" y2="180" stroke="#47689a" stroke-width="0.8"/>
+<line x1="98.3" y1="110" x2="98.3" y2="180" stroke="#47689a" stroke-width="0.8"/>
+<line x1="40" y1="133" x2="110" y2="133" stroke="#e4dccb" stroke-width="1.5"/><line x1="40" y1="157" x2="110" y2="157" stroke="#e4dccb" stroke-width="1.5"/>
+<text x="75" y="34" font-size="15" font-weight="700" fill="#1d3557" text-anchor="middle">Cell</text>
+<text x="75" y="270" font-size="12" fill="#5b616b" text-anchor="middle">one silicon cell</text>
+<rect x="23.0" y="282" width="104" height="28" rx="14" fill="#fdf0d2"/>
+<text x="75" y="301" font-size="13" font-weight="700" fill="#9a6400" text-anchor="middle">≈ 0.6–0.7 V</text>
+<line x1="122" y1="145" x2="150" y2="145" stroke="#e09a10" stroke-width="3" marker-end="url(#ar)"/>
+<rect x="162" y="67" width="84" height="136" rx="3" fill="#e4dccb"/>
+<rect x="165" y="70" width="78" height="130" fill="#1d3557"/>
+<line x1="178" y1="70" x2="178" y2="200" stroke="#47689a"/>
+<line x1="191" y1="70" x2="191" y2="200" stroke="#47689a"/>
+<line x1="204" y1="70" x2="204" y2="200" stroke="#47689a"/>
+<line x1="217" y1="70" x2="217" y2="200" stroke="#47689a"/>
+<line x1="230" y1="70" x2="230" y2="200" stroke="#47689a"/>
+<line x1="165" y1="83" x2="243" y2="83" stroke="#47689a"/>
+<line x1="165" y1="96" x2="243" y2="96" stroke="#47689a"/>
+<line x1="165" y1="109" x2="243" y2="109" stroke="#47689a"/>
+<line x1="165" y1="122" x2="243" y2="122" stroke="#47689a"/>
+<line x1="165" y1="135" x2="243" y2="135" stroke="#47689a"/>
+<line x1="165" y1="148" x2="243" y2="148" stroke="#47689a"/>
+<line x1="165" y1="161" x2="243" y2="161" stroke="#47689a"/>
+<line x1="165" y1="174" x2="243" y2="174" stroke="#47689a"/>
+<line x1="165" y1="187" x2="243" y2="187" stroke="#47689a"/>
+<text x="204" y="34" font-size="15" font-weight="700" fill="#1d3557" text-anchor="middle">Module</text>
+<text x="204" y="270" font-size="12" fill="#5b616b" text-anchor="middle">60 cells in series</text>
+<rect x="152.0" y="282" width="104" height="28" rx="14" fill="#fdf0d2"/>
+<text x="204" y="301" font-size="13" font-weight="700" fill="#9a6400" text-anchor="middle">≈ 37 V</text>
+<line x1="258" y1="145" x2="286" y2="145" stroke="#e09a10" stroke-width="3" marker-end="url(#ar)"/>
+<rect x="300" y="105" width="16" height="28" fill="#1d3557" stroke="#47689a" stroke-width="0.8"/>
+<path d="M314,137 q6,8 12,0" fill="none" stroke="#e09a10" stroke-width="1.5"/>
+<rect x="320" y="105" width="16" height="28" fill="#1d3557" stroke="#47689a" stroke-width="0.8"/>
+<path d="M334,137 q6,8 12,0" fill="none" stroke="#e09a10" stroke-width="1.5"/>
+<rect x="340" y="105" width="16" height="28" fill="#1d3557" stroke="#47689a" stroke-width="0.8"/>
+<path d="M354,137 q6,8 12,0" fill="none" stroke="#e09a10" stroke-width="1.5"/>
+<rect x="360" y="105" width="16" height="28" fill="#1d3557" stroke="#47689a" stroke-width="0.8"/>
+<path d="M374,137 q6,8 12,0" fill="none" stroke="#e09a10" stroke-width="1.5"/>
+<rect x="380" y="105" width="16" height="28" fill="#1d3557" stroke="#47689a" stroke-width="0.8"/>
+<path d="M394,137 q6,8 12,0" fill="none" stroke="#e09a10" stroke-width="1.5"/>
+<rect x="400" y="105" width="16" height="28" fill="#1d3557" stroke="#47689a" stroke-width="0.8"/>
+<path d="M414,137 q6,8 12,0" fill="none" stroke="#e09a10" stroke-width="1.5"/>
+<rect x="420" y="105" width="16" height="28" fill="#1d3557" stroke="#47689a" stroke-width="0.8"/>
+<path d="M434,137 q6,8 12,0" fill="none" stroke="#e09a10" stroke-width="1.5"/>
+<rect x="440" y="105" width="16" height="28" fill="#1d3557" stroke="#47689a" stroke-width="0.8"/>
+<path d="M454,137 q6,8 12,0" fill="none" stroke="#e09a10" stroke-width="1.5"/>
+<rect x="460" y="105" width="16" height="28" fill="#1d3557" stroke="#47689a" stroke-width="0.8"/>
+<path d="M474,137 q6,8 12,0" fill="none" stroke="#e09a10" stroke-width="1.5"/>
+<rect x="480" y="105" width="16" height="28" fill="#1d3557" stroke="#47689a" stroke-width="0.8"/>
+<line x1="302" y1="133" x2="302" y2="175" stroke="#b42318" stroke-width="2"/><text x="298" y="190" font-size="12" font-weight="700" fill="#b42318">+</text>
+<line x1="494" y1="133" x2="494" y2="175" stroke="#1f2328" stroke-width="2"/><text x="490" y="190" font-size="14" font-weight="700" fill="#1f2328">−</text>
+<text x="398" y="160" font-size="11" fill="#5b616b" text-anchor="middle">+ to − jumpers (series)</text>
+<text x="398" y="34" font-size="15" font-weight="700" fill="#1d3557" text-anchor="middle">String</text>
+<text x="398" y="270" font-size="12" fill="#5b616b" text-anchor="middle">10 modules in series</text>
+<rect x="346.0" y="282" width="104" height="28" rx="14" fill="#fdf0d2"/>
+<text x="398" y="301" font-size="13" font-weight="700" fill="#9a6400" text-anchor="middle">≈ 370 V</text>
+<line x1="508" y1="145" x2="536" y2="145" stroke="#e09a10" stroke-width="3" marker-end="url(#ar)"/>
+<rect x="548" y="80" width="12" height="40" fill="#1d3557" stroke="#47689a" stroke-width="0.6"/>
+<rect x="562" y="80" width="12" height="40" fill="#1d3557" stroke="#47689a" stroke-width="0.6"/>
+<rect x="576" y="80" width="12" height="40" fill="#1d3557" stroke="#47689a" stroke-width="0.6"/>
+<rect x="590" y="80" width="12" height="40" fill="#1d3557" stroke="#47689a" stroke-width="0.6"/>
+<rect x="604" y="80" width="12" height="40" fill="#1d3557" stroke="#47689a" stroke-width="0.6"/>
+<rect x="618" y="80" width="12" height="40" fill="#1d3557" stroke="#47689a" stroke-width="0.6"/>
+<rect x="632" y="80" width="12" height="40" fill="#1d3557" stroke="#47689a" stroke-width="0.6"/>
+<rect x="646" y="80" width="12" height="40" fill="#1d3557" stroke="#47689a" stroke-width="0.6"/>
+<rect x="660" y="80" width="12" height="40" fill="#1d3557" stroke="#47689a" stroke-width="0.6"/>
+<rect x="674" y="80" width="12" height="40" fill="#1d3557" stroke="#47689a" stroke-width="0.6"/>
+<rect x="548" y="140" width="12" height="40" fill="#1d3557" stroke="#47689a" stroke-width="0.6"/>
+<rect x="562" y="140" width="12" height="40" fill="#1d3557" stroke="#47689a" stroke-width="0.6"/>
+<rect x="576" y="140" width="12" height="40" fill="#1d3557" stroke="#47689a" stroke-width="0.6"/>
+<rect x="590" y="140" width="12" height="40" fill="#1d3557" stroke="#47689a" stroke-width="0.6"/>
+<rect x="604" y="140" width="12" height="40" fill="#1d3557" stroke="#47689a" stroke-width="0.6"/>
+<rect x="618" y="140" width="12" height="40" fill="#1d3557" stroke="#47689a" stroke-width="0.6"/>
+<rect x="632" y="140" width="12" height="40" fill="#1d3557" stroke="#47689a" stroke-width="0.6"/>
+<rect x="646" y="140" width="12" height="40" fill="#1d3557" stroke="#47689a" stroke-width="0.6"/>
+<rect x="660" y="140" width="12" height="40" fill="#1d3557" stroke="#47689a" stroke-width="0.6"/>
+<rect x="674" y="140" width="12" height="40" fill="#1d3557" stroke="#47689a" stroke-width="0.6"/>
+<rect x="588" y="200" width="60" height="34" rx="5" fill="#ffffff" stroke="#1d3557" stroke-width="2"/>
+<text x="618" y="221" font-size="11" font-weight="700" fill="#1d3557" text-anchor="middle">INVERTER</text>
+<path d="M550,120 L542,120 L542,212 L588,212" fill="none" stroke="#b42318" stroke-width="2"/>
+<path d="M550,180 L542,180" fill="none" stroke="#b42318" stroke-width="2"/>
+<path d="M686,120 L694,120 L694,222 L648,222" fill="none" stroke="#1f2328" stroke-width="2"/>
+<path d="M686,180 L694,180" fill="none" stroke="#1f2328" stroke-width="2"/>
+<text x="618" y="34" font-size="15" font-weight="700" fill="#1d3557" text-anchor="middle">Array</text>
+<text x="618" y="270" font-size="12" fill="#5b616b" text-anchor="middle">2 strings, 20 modules</text>
+<rect x="543.0" y="282" width="150" height="28" rx="14" fill="#fdf0d2"/>
+<text x="618" y="301" font-size="13" font-weight="700" fill="#9a6400" text-anchor="middle">370 V · 2× current</text>
+<text x="360" y="332" font-size="11" fill="#5b616b" text-anchor="middle">Series adds voltage · parallel adds current · values are approximate Voc at STC</text>
+</svg>

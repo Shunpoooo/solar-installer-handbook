@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 470" font-family="Inter, system-ui, sans-serif">
+<title>AC-coupled versus DC-coupled battery storage block diagrams</title>
+<rect width="720" height="470" fill="#fff"/>
+<defs><marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#5b616b"/></marker></defs>
+<text x="20" y="28" font-size="14" font-weight="700" fill="#1d3557">AC-coupled · battery has its own inverter</text>
+<g transform="translate(40 50)">
+<rect x="0" y="0" width="28" height="44" fill="#1d3557" stroke="#47689a"/>
+<path d="M14 0v44M0 15h28M0 29h28" stroke="#47689a" stroke-width="0.7"/>
+<rect x="30" y="0" width="28" height="44" fill="#1d3557" stroke="#47689a"/>
+<path d="M44 0v44M30 15h28M30 29h28" stroke="#47689a" stroke-width="0.7"/>
+<rect x="60" y="0" width="28" height="44" fill="#1d3557" stroke="#47689a"/>
+<path d="M74 0v44M60 15h28M60 29h28" stroke="#47689a" stroke-width="0.7"/>
+<text x="44" y="60" text-anchor="middle" font-size="11.5" font-weight="700" fill="#1f2328">PV array</text></g>
+<rect x="190" y="52" width="120" height="50" rx="7" fill="#fff" stroke="#1d3557" stroke-width="2"/>
+<text x="250.0" y="73.0" text-anchor="middle" font-size="12" font-weight="700" fill="#1d3557">PV inverter</text>
+<text x="250.0" y="89.0" text-anchor="middle" font-size="10.5" fill="#5b616b">DC → AC</text>
+<path d="M130 72 H190" fill="none" stroke="#b42318" stroke-width="3" />
+<text x="150" y="66" font-size="10.5" font-weight="700" fill="#b42318">DC</text>
+<rect x="420" y="110" width="130" height="70" rx="7" fill="#f3eee2" stroke="#5b616b" stroke-width="2"/>
+<text x="485.0" y="141.0" text-anchor="middle" font-size="12" font-weight="700" fill="#1d3557">Main panel</text>
+<text x="485.0" y="157.0" text-anchor="middle" font-size="10.5" fill="#5b616b">AC busbar</text>
+<path d="M310 77 H370 V130 H420" fill="none" stroke="#1f2328" stroke-width="3" />
+<text x="330" y="70" font-size="10.5" font-weight="700" fill="#1f2328">AC</text>
+<rect x="60" y="170" width="70" height="56" rx="5" fill="#e5f4ec" stroke="#1f7a4d" stroke-width="2"/>
+<rect x="85" y="164" width="20" height="6" fill="#1f7a4d"/>
+<text x="95" y="196" text-anchor="middle" font-size="12" font-weight="700" fill="#1f7a4d">Battery</text>
+<text x="95" y="212" text-anchor="middle" font-size="10.5" fill="#1f7a4d">DC</text>
+<rect x="190" y="170" width="120" height="56" rx="7" fill="#fff" stroke="#1d3557" stroke-width="2"/>
+<text x="250.0" y="194.0" text-anchor="middle" font-size="12" font-weight="700" fill="#1d3557">Battery inverter</text>
+<text x="250.0" y="210.0" text-anchor="middle" font-size="10.5" fill="#5b616b">AC ↔ DC</text>
+<path d="M130 198 H190" fill="none" stroke="#b42318" stroke-width="3" />
+<text x="150" y="192" font-size="10.5" font-weight="700" fill="#b42318">DC</text>
+<path d="M310 198 H370 V160 H420" fill="none" stroke="#1f2328" stroke-width="3" />
+<text x="330" y="192" font-size="10.5" font-weight="700" fill="#1f2328">AC</text>
+<rect x="600" y="120" width="90" height="50" rx="7" fill="#e6ecf5" stroke="#5b616b" stroke-width="2"/>
+<text x="645.0" y="141.0" text-anchor="middle" font-size="12" font-weight="700" fill="#1d3557">Utility</text>
+<text x="645.0" y="157.0" text-anchor="middle" font-size="10.5" fill="#5b616b">meter / grid</text>
+<path d="M550 145 H600" fill="none" stroke="#1f2328" stroke-width="3" />
+<text x="420" y="214" font-size="11" fill="#1f2328"><tspan font-weight="700">Solar → battery path:</tspan> DC→AC→DC,</text>
+<text x="420" y="229" font-size="11" fill="#1f2328">then DC→AC again when used.</text>
+<text x="420" y="244" font-size="11" fill="#1f7a4d">✓ Easy retrofit to existing PV</text>
+<line x1="20" y1="262" x2="700" y2="262" stroke="#e4dccb"/>
+<text x="20" y="290" font-size="14" font-weight="700" fill="#1d3557">DC-coupled · one hybrid inverter shares PV and battery</text>
+<g transform="translate(40 310)">
+<rect x="0" y="0" width="28" height="44" fill="#1d3557" stroke="#47689a"/>
+<path d="M14 0v44M0 15h28M0 29h28" stroke="#47689a" stroke-width="0.7"/>
+<rect x="30" y="0" width="28" height="44" fill="#1d3557" stroke="#47689a"/>
+<path d="M44 0v44M30 15h28M30 29h28" stroke="#47689a" stroke-width="0.7"/>
+<rect x="60" y="0" width="28" height="44" fill="#1d3557" stroke="#47689a"/>
+<path d="M74 0v44M60 15h28M60 29h28" stroke="#47689a" stroke-width="0.7"/>
+<text x="44" y="60" text-anchor="middle" font-size="11.5" font-weight="700" fill="#1f2328">PV array</text></g>
+<rect x="60" y="400" width="70" height="56" rx="5" fill="#e5f4ec" stroke="#1f7a4d" stroke-width="2"/>
+<rect x="85" y="394" width="20" height="6" fill="#1f7a4d"/>
+<text x="95" y="426" text-anchor="middle" font-size="12" font-weight="700" fill="#1f7a4d">Battery</text>
+<text x="95" y="442" text-anchor="middle" font-size="10.5" fill="#1f7a4d">DC</text>
+<rect x="200" y="330" width="150" height="110" rx="7" fill="#fdf0d2" stroke="#9a6400" stroke-width="2"/><text x="275" y="352" text-anchor="middle" font-size="12" font-weight="700" fill="#1d3557">Hybrid inverter</text>
+<rect x="208" y="364" width="134" height="26" rx="4" fill="#fff" stroke="#9a6400"/><text x="275" y="381" text-anchor="middle" font-size="10.5" fill="#9a6400">PV MPPT / DC-DC</text>
+<rect x="208" y="398" width="134" height="26" rx="4" fill="#fff" stroke="#9a6400"/><text x="275" y="415" text-anchor="middle" font-size="10.5" fill="#9a6400">DC bus → AC inverter</text>
+<path d="M130 332 H170 V377 H208" fill="none" stroke="#b42318" stroke-width="3" />
+<text x="150" y="326" font-size="10.5" font-weight="700" fill="#b42318">PV DC</text>
+<path d="M130 428 H170 V411 H208" fill="none" stroke="#b42318" stroke-width="3" />
+<text x="138" y="446" font-size="10.5" font-weight="700" fill="#b42318">batt DC</text>
+<rect x="420" y="360" width="130" height="70" rx="7" fill="#f3eee2" stroke="#5b616b" stroke-width="2"/>
+<text x="485.0" y="391.0" text-anchor="middle" font-size="12" font-weight="700" fill="#1d3557">Main panel</text>
+<text x="485.0" y="407.0" text-anchor="middle" font-size="10.5" fill="#5b616b">AC busbar</text>
+<path d="M350 395 H420" fill="none" stroke="#1f2328" stroke-width="3" />
+<text x="375" y="388" font-size="10.5" font-weight="700" fill="#1f2328">AC</text>
+<rect x="600" y="370" width="90" height="50" rx="7" fill="#e6ecf5" stroke="#5b616b" stroke-width="2"/>
+<text x="645.0" y="391.0" text-anchor="middle" font-size="12" font-weight="700" fill="#1d3557">Utility</text>
+<text x="645.0" y="407.0" text-anchor="middle" font-size="10.5" fill="#5b616b">meter / grid</text>
+<path d="M550 395 H600" fill="none" stroke="#1f2328" stroke-width="3" />
+<text x="420" y="452" font-size="11" fill="#1f2328"><tspan font-weight="700">Solar → battery path:</tspan> stays DC (one conversion).</text>
+<text x="420" y="300" font-size="11" fill="#1f7a4d">✓ Fewer conversions, one inverter</text>
+<text x="420" y="316" font-size="11" fill="#b42318">✗ Usually needs a matched brand</text>
+<text x="700" y="28" text-anchor="end" font-size="10.5" fill="#5b616b">red = DC · black = AC</text>
+</svg>

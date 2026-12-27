@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 380" font-family="Inter, system-ui, sans-serif">
+  <title>Two pathways to NABCEP PV Installation Professional certification: standard and Board Eligible</title>
+  <defs>
+    <marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#5b616b"/></marker>
+  </defs>
+  <rect width="720" height="380" fill="#ffffff"/>
+  <text x="20" y="34" font-size="13" font-weight="700" fill="#9a6400" letter-spacing="1">STANDARD PATHWAY</text>
+  <text x="20" y="194" font-size="13" font-weight="700" fill="#9a6400" letter-spacing="1">BOARD ELIGIBLE PATHWAY</text>
+  <!-- standard row y=50..120 -->
+  <g font-size="12" text-anchor="middle">
+    <rect x="20" y="50" width="120" height="70" rx="10" fill="#e6ecf5" stroke="#1d3557"/>
+    <text x="80" y="80" font-weight="700" fill="#1d3557">OSHA 10</text>
+    <text x="80" y="98" font-size="11" fill="#5b616b">or equivalent</text>
+    <rect x="160" y="50" width="140" height="70" rx="10" fill="#e6ecf5" stroke="#1d3557"/>
+    <text x="230" y="76" font-weight="700" fill="#1d3557">58 h advanced</text>
+    <text x="230" y="92" font-weight="700" fill="#1d3557">PV training</text>
+    <text x="230" y="109" font-size="11" fill="#5b616b">40 h accredited</text>
+    <rect x="320" y="50" width="140" height="70" rx="10" fill="#e6ecf5" stroke="#1d3557"/>
+    <text x="390" y="76" font-weight="700" fill="#1d3557">6 project credits</text>
+    <text x="390" y="93" font-size="11" fill="#5b616b">decision-making role,</text>
+    <text x="390" y="107" font-size="11" fill="#5b616b">documented</text>
+    <rect x="480" y="50" width="100" height="70" rx="10" fill="#fdf0d2" stroke="#e09a10"/>
+    <text x="530" y="82" font-weight="700" fill="#9a6400">Apply &amp;</text>
+    <text x="530" y="98" font-weight="700" fill="#9a6400">pass exam</text>
+  </g>
+  <g stroke="#5b616b" stroke-width="2" marker-end="url(#ar)">
+    <line x1="140" y1="85" x2="158" y2="85"/>
+    <line x1="300" y1="85" x2="318" y2="85"/>
+    <line x1="460" y1="85" x2="478" y2="85"/>
+    <path d="M580,85 C620,85 620,150 640,170" fill="none"/>
+  </g>
+  <!-- board eligible row y=210..280 -->
+  <g font-size="12" text-anchor="middle">
+    <rect x="20" y="210" width="140" height="70" rx="10" fill="#e6ecf5" stroke="#1d3557"/>
+    <text x="90" y="236" font-weight="700" fill="#1d3557">58 h advanced</text>
+    <text x="90" y="252" font-weight="700" fill="#1d3557">PV training</text>
+    <text x="90" y="269" font-size="11" fill="#5b616b">40 h accredited</text>
+    <rect x="180" y="210" width="100" height="70" rx="10" fill="#fdf0d2" stroke="#e09a10"/>
+    <text x="230" y="242" font-weight="700" fill="#9a6400">Pass the</text>
+    <text x="230" y="258" font-weight="700" fill="#9a6400">PVIP exam</text>
+    <rect x="300" y="210" width="130" height="70" rx="10" fill="#f3eee2" stroke="#5b616b"/>
+    <text x="365" y="240" font-weight="700" fill="#1f2328">Board Eligible</text>
+    <text x="365" y="257" font-size="11" fill="#5b616b">temporary status</text>
+    <rect x="450" y="210" width="150" height="70" rx="10" fill="#e6ecf5" stroke="#1d3557"/>
+    <text x="525" y="234" font-weight="700" fill="#1d3557">Within 3 years:</text>
+    <text x="525" y="251" font-size="11" fill="#5b616b">earn 6 project credits,</text>
+    <text x="525" y="265" font-size="11" fill="#5b616b">submit conversion app</text>
+  </g>
+  <g stroke="#5b616b" stroke-width="2" marker-end="url(#ar)">
+    <line x1="160" y1="245" x2="178" y2="245"/>
+    <line x1="280" y1="245" x2="298" y2="245"/>
+    <line x1="430" y1="245" x2="448" y2="245"/>
+    <path d="M600,245 C620,245 625,215 640,205" fill="none"/>
+  </g>
+  <!-- outcome -->
+  <rect x="614" y="160" width="96" height="56" rx="10" fill="#1d3557"/>
+  <text x="662" y="184" font-size="12" font-weight="700" fill="#ffffff" text-anchor="middle">Board</text>
+  <text x="662" y="200" font-size="12" font-weight="700" fill="#ffffff" text-anchor="middle">Certified PVIP</text>
+  <!-- recert -->
+  <rect x="20" y="312" width="690" height="52" rx="10" fill="#e5f4ec"/>
+  <text x="36" y="334" font-size="13" font-weight="700" fill="#1f7a4d">Keep it: recertify every 3 years</text>
+  <text x="36" y="352" font-size="12" fill="#1f2328">30 hours of NABCEP-approved continuing education (category minimums apply), plus fee and documentation.</text>
+  <text x="20" y="300" font-size="11" fill="#5b616b">Requirements as listed by NABCEP in 2026 · check the current Certification Handbook before applying</text>
+</svg>

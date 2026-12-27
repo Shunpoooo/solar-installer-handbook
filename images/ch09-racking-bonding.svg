@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 440" font-family="Inter, system-ui, sans-serif">
+  <title>Bonding a rail-mounted PV array: bonding mid-clamps, bonding splice, WEEB washer detail, and one listed lug connecting the EGC</title>
+  <rect width="720" height="440" fill="#ffffff"/>
+  <text x="20" y="30" font-size="15" font-weight="700" fill="#1f2328">Bond path on a UL 2703 rail system</text>
+  <!-- rails (oblique) -->
+  <g stroke="#5b616b" stroke-width="1.5">
+    <polygon points="40,130 470,130 490,118 60,118" fill="#d7dadf"/>
+    <polygon points="40,250 470,250 490,238 60,238" fill="#d7dadf"/>
+  </g>
+    <!-- modules (oblique parallelograms) -->
+  <g>
+    <polygon points="70,100 240,100 270,270 100,270" fill="#1d3557" stroke="#8a9099" stroke-width="4"/>
+    <polygon points="250,100 420,100 450,270 280,270" fill="#1d3557" stroke="#8a9099" stroke-width="4"/>
+    <g stroke="#47689a" stroke-width="1">
+      <path d="M112.5 100 L142.5 270 M155 100 L185 270 M197.5 100 L227.5 270"/>
+      <path d="M75 128 L245 128 M80 157 L250 157 M85 185 L255 185 M90 213 L260 213 M95 242 L265 242"/>
+      <path d="M292.5 100 L322.5 270 M335 100 L365 270 M377.5 100 L407.5 270"/>
+      <path d="M255 128 L425 128 M260 157 L430 157 M265 185 L435 185 M270 213 L440 213 M275 242 L445 242"/>
+    </g>
+  </g>
+  <!-- splice (rail hidden under modules) -->
+  <rect x="300" y="234" width="40" height="20" rx="2" fill="#e09a10" fill-opacity="0.45" stroke="#e09a10" stroke-width="2" stroke-dasharray="4 2"/>
+  <!-- mid clamps -->
+  <g fill="#c9ccd1" stroke="#1f2328" stroke-width="1.2">
+    <rect x="240" y="112" width="16" height="14" rx="2"/>
+    <rect x="262" y="232" width="16" height="14" rx="2"/>
+    <rect x="58" y="112" width="12" height="14" rx="2"/>
+    <rect x="420" y="112" width="12" height="14" rx="2"/>
+    <rect x="88" y="232" width="12" height="14" rx="2"/>
+    <rect x="450" y="232" width="12" height="14" rx="2"/>
+  </g>
+  <circle cx="248" cy="119" r="3" fill="#1f7a4d"/>
+  <circle cx="270" cy="239" r="3" fill="#1f7a4d"/>
+  <!-- labels for clamps -->
+  <path d="M248 112 L 300 60" stroke="#1f2328" stroke-width="1"/>
+  <text x="304" y="52" font-size="12" font-weight="700" fill="#1f2328">Bonding mid-clamp</text>
+  <text x="304" y="67" font-size="11" fill="#5b616b">pins pierce anodizing on both frames and the rail</text>
+  <!-- splice label -->
+  <path d="M320 252 L 360 300" stroke="#1f2328" stroke-width="1"/>
+  <text x="300" y="316" font-size="12" font-weight="700" fill="#9a6400">Rail splice (rail runs under modules)</text>
+  <text x="300" y="331" font-size="11" fill="#5b616b">bonding splice, or add a listed jumper</text>
+  <text x="300" y="345" font-size="11" fill="#5b616b">(always across thermal-expansion gaps)</text>
+  <!-- lug + EGC -->
+  <rect x="470" y="232" width="18" height="16" rx="2" fill="#e5f4ec" stroke="#1f7a4d" stroke-width="1.5"/>
+  <rect x="470" y="112" width="18" height="16" rx="2" fill="#e5f4ec" stroke="#1f7a4d" stroke-width="1.5"/>
+  <path d="M488 120 H 520 V 240 H 488" fill="none" stroke="#1f7a4d" stroke-width="3"/>
+  <path d="M520 240 V 300 H 690" fill="none" stroke="#1f7a4d" stroke-width="3"/>
+  <text x="530" y="160" font-size="12" font-weight="700" fill="#1f7a4d">Listed lay-in lug</text>
+  <text x="530" y="175" font-size="11" fill="#5b616b">one per rail (or per manual)</text>
+  <text x="530" y="290" font-size="12" font-weight="700" fill="#1f7a4d">6 AWG bare Cu EGC</text>
+  <text x="600" y="318" font-size="11" fill="#5b616b">→ to inverter / J-box</text>
+
+  <!-- WEEB detail -->
+  <rect x="20" y="300" width="250" height="126" rx="8" fill="#f3eee2" stroke="#e4dccb"/>
+  <text x="32" y="320" font-size="12" font-weight="700" fill="#1f2328">Detail: bonding washer (WEEB)</text>
+  <rect x="40" y="340" width="200" height="16" fill="#8a9099"/>
+  <rect x="40" y="338" width="200" height="3" fill="#47689a"/>
+  <text x="246" y="352" font-size="10" fill="#5b616b">frame</text>
+  <rect x="40" y="370" width="200" height="16" fill="#c9ccd1"/>
+  <rect x="40" y="384" width="200" height="3" fill="#47689a"/>
+  <text x="246" y="383" font-size="10" fill="#5b616b">rail</text>
+  <rect x="60" y="358" width="160" height="10" fill="#e5e7ea" stroke="#5b616b"/>
+  <g fill="#1f7a4d">
+    <polygon points="80,358 86,350 92,358"/><polygon points="130,358 136,350 142,358"/><polygon points="180,358 186,350 192,358"/>
+    <polygon points="100,368 106,376 112,368"/><polygon points="150,368 156,376 162,368"/><polygon points="200,368 206,376 212,368"/>
+  </g>
+  <text x="32" y="404" font-size="11" fill="#1f2328">Teeth bite through the anodized layer (blue)</text>
+  <text x="32" y="418" font-size="11" fill="#1f2328">when the bolt reaches spec torque. Single use.</text>
+  <!-- footer note -->
+  <text x="360" y="432" text-anchor="middle" font-size="11" fill="#5b616b"> </text>
+  <rect x="300" y="360" width="406" height="66" rx="8" fill="#e5f4ec" stroke="#1f7a4d"/>
+  <text x="503" y="382" text-anchor="middle" font-size="12" font-weight="700" fill="#1f2328">Every separate rail section needs a bond path.</text>
+  <text x="503" y="400" text-anchor="middle" font-size="11" fill="#1f2328">Follow the racking manual's bonding diagram, use only listed</text>
+  <text x="503" y="415" text-anchor="middle" font-size="11" fill="#1f2328">modules and hardware, and torque with a calibrated wrench.</text>
+</svg>
