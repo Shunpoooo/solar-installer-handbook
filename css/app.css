@@ -239,3 +239,53 @@ input[type=range]{width:100%;accent-color:var(--sun)}
   .page,.content{padding:24px 18px 60px} .cover{padding:34px 20px 60px}
 }
 @media print{ .top,.toc,.rail,.pager,.markdone{display:none} .shell{display:block} main.read{max-width:none;padding:0} }
+
+/* ---------- Floating scientific calculator (js/scicalc.js) ---------- */
+.calc-fab{position:fixed;right:18px;bottom:calc(18px + env(safe-area-inset-bottom));z-index:40;width:54px;height:54px;border-radius:50%;border:none;background:var(--navy);color:#fff;display:grid;place-items:center;box-shadow:0 6px 18px rgba(0,0,0,.22);cursor:pointer;padding:0}
+[data-theme="dark"] .calc-fab{background:var(--sun);color:#1b1f25}
+.calc-fab svg{width:26px;height:26px}
+.calc-fab:hover{transform:translateY(-1px);box-shadow:0 8px 22px rgba(0,0,0,.28)}
+.calc-fab[hidden],.calc[hidden]{display:none}
+.calc{position:fixed;z-index:41;width:340px;background:var(--card);border:1px solid var(--rule);border-radius:14px;box-shadow:0 14px 40px rgba(0,0,0,.25);font-family:var(--sans);display:flex;flex-direction:column;overflow:hidden;color:var(--ink)}
+.calc-h{display:flex;align-items:center;gap:8px;padding:8px 10px 8px 12px;background:var(--paper2);border-bottom:1px solid var(--rule);cursor:grab;user-select:none;touch-action:none;font-size:14px}
+.calc-h b{flex:1}
+.calc-grip{color:var(--ink2);font-size:14px}
+.calc-deg{font:600 12px var(--sans);letter-spacing:.04em;border:1px solid var(--rule);background:var(--card);color:var(--navy);border-radius:6px;padding:4px 8px;cursor:pointer}
+.calc-min,.calc-x{border:none;background:none;color:var(--ink2);font-size:16px;width:30px;height:30px;border-radius:6px;cursor:pointer}
+.calc-min:hover,.calc-x:hover{background:var(--card)}
+.calc-hist{max-height:84px;overflow-y:auto;padding:4px 12px 0;font-family:var(--mono);font-size:12px}
+.calc-hist:empty{display:none}
+.calc-hr{display:flex;justify-content:space-between;gap:8px}
+.calc-hr button{border:none;background:none;font:inherit;color:var(--ink2);padding:2px 0;cursor:pointer;text-align:left;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.calc-hr .calc-hv{color:var(--navy);flex:none;font-weight:600}
+.calc-screen{padding:6px 12px 8px;border-bottom:1px solid var(--rule)}
+.calc-in{width:100%;border:none;background:none;font:600 24px var(--mono);color:var(--ink);text-align:right;padding:4px 0;outline:none;caret-color:var(--sun)}
+.calc-prev{min-height:20px;text-align:right;font:14px var(--mono);color:var(--ink2)}
+.calc-prev.err{color:var(--red)}
+.calc-insert{margin:8px 10px 0;border:1px dashed var(--sun);background:var(--sun-soft);color:var(--sun-ink);border-radius:8px;padding:7px 10px;font:600 13px var(--sans);cursor:pointer;text-align:left}
+.calc-insert:disabled{opacity:.5;cursor:default}
+.calc-keys{display:grid;grid-template-columns:repeat(5,1fr);gap:6px;padding:10px}
+.calc-keys .k{height:38px;border:1px solid var(--rule);border-radius:8px;background:var(--paper);color:var(--ink);font:500 15px var(--sans);cursor:pointer;padding:0;touch-action:manipulation}
+.calc-keys .k:active{transform:scale(.96)}
+.calc-keys .k-fn{font-size:13px;color:var(--navy);background:var(--navy-soft);border-color:transparent}
+.calc-keys .k-n{font:600 17px var(--sans);background:var(--card)}
+.calc-keys .k-op{font-size:18px;color:var(--sun-ink);background:var(--sun-soft);border-color:transparent}
+.calc-keys .k-clr,.calc-keys .k-del{color:var(--red);background:var(--red-soft);border-color:transparent}
+.calc-keys .k-eqk{background:var(--navy);color:#fff;border-color:var(--navy);font-size:19px}
+[data-theme="dark"] .calc-keys .k-eqk{background:var(--sun);border-color:var(--sun);color:#1b1f25}
+.calc-flash{box-shadow:0 0 0 3px var(--sun) !important;transition:box-shadow .2s}
+@media (max-width:639px){
+  .calc{left:0 !important;right:0;bottom:0;top:auto !important;width:auto;border-radius:16px 16px 0 0;padding-bottom:env(safe-area-inset-bottom);max-height:78vh}
+  .calc-h{cursor:default}
+  .calc-grip{display:none}
+  .calc-keys{gap:5px;padding:8px}
+  .calc-keys .k{height:40px}
+  .calc-hist{max-height:52px}
+  .calc-in{font-size:22px}
+  body.calc-open{padding-bottom:62vh}
+  .calc-fab{bottom:calc(14px + env(safe-area-inset-bottom));right:14px}
+}
+.calc.mini .calc-keys,.calc.mini .calc-hist{display:none}
+.calc.mini .calc-screen{cursor:pointer}
+.calc.mini .calc-insert{margin-bottom:10px}
+@media print{.calc-fab,.calc{display:none !important}}

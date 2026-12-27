@@ -33,3 +33,9 @@ Live site: https://shunpoooo.github.io/solar-installer-handbook/
 
 It opens full-screen with its own icon and works offline. `node tools/build.js` also regenerates `sw.js`
 (the offline file list), so new content is cached and installed phones update on the next launch after a push.
+
+## Scientific calculator
+
+Tap the round calculator button (bottom-right, on every page). It handles sin/cos/tan and inverses (DEG/RAD),
+ln, log, powers, roots, n!, %, π, e, Ans and E-notation, keeps a history, and can be dragged on desktop or
+minimized on phones. Tap an answer box first, then **Insert** drops the result straight into it.
